@@ -1,0 +1,4 @@
+2026-12-01T03:16:35.125184207Z time="2026/12/01 03:16:35" level=warning msg="[http] listening on [::]:8025 without --ui-auth-file or --allowed-hosts; the API is reachable from any host that can route to this interface"
+2026-12-01T03:16:35.125500564Z time="2026/12/01 03:16:35" level=info msg="[smtpd] starting on [::]:1025 (no encryption)"
+2026-12-01T03:16:35.126007564Z time="2026/12/01 03:16:35" level=info msg="[http] starting on [::]:8025"
+2026-12-01T03:16:35.126014594Z time="2026/12/01 03:16:35" level=info msg="[http] accessible via http://localhost:8025/"

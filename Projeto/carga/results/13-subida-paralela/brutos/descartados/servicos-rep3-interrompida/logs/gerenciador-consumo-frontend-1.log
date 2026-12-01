@@ -1,0 +1,50 @@
+2026-12-01T02:17:16.448996817Z /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+2026-12-01T02:17:16.449015828Z /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+2026-12-01T02:17:16.449631370Z /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+2026-12-01T02:17:16.453686435Z 10-listen-on-ipv6-by-default.sh: info: Getting the checksum of /etc/nginx/conf.d/default.conf
+2026-12-01T02:17:16.459480325Z 10-listen-on-ipv6-by-default.sh: info: Enabled listen on IPv6 in /etc/nginx/conf.d/default.conf
+2026-12-01T02:17:16.459666893Z /docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-resolvers.envsh
+2026-12-01T02:17:16.459828992Z /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+2026-12-01T02:17:16.463308922Z 20-envsubst-on-templates.sh: Running envsubst on /etc/nginx/templates/default.conf.template to /etc/nginx/conf.d/default.conf
+2026-12-01T02:17:16.464501144Z /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+2026-12-01T02:17:16.465479457Z /docker-entrypoint.sh: Configuration complete; ready for start up
+2026-12-01T02:17:16.471444259Z 2026/12/01 02:17:16 [notice] 1#1: using the "epoll" event method
+2026-12-01T02:17:16.471451369Z 2026/12/01 02:17:16 [notice] 1#1: nginx/1.31.9
+2026-12-01T02:17:16.471453290Z 2026/12/01 02:17:16 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2026-12-01T02:17:16.471454720Z 2026/12/01 02:17:16 [notice] 1#1: OS: Linux 6.18.33.2-microsoft-standard-WSL2
+2026-12-01T02:17:16.471456030Z 2026/12/01 02:17:16 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2026-12-01T02:17:16.471783022Z 2026/12/01 02:17:16 [notice] 1#1: start worker processes
+2026-12-01T02:17:16.471955367Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 36
+2026-12-01T02:17:16.472149354Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 37
+2026-12-01T02:17:16.472217449Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 38
+2026-12-01T02:17:16.472432977Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 39
+2026-12-01T02:17:16.472620634Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 40
+2026-12-01T02:17:16.472841612Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 41
+2026-12-01T02:17:16.473066322Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 42
+2026-12-01T02:17:16.473326443Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 43
+2026-12-01T02:17:16.473561634Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 44
+2026-12-01T02:17:16.473839567Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 45
+2026-12-01T02:17:16.474126612Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 46
+2026-12-01T02:17:16.474403520Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 47
+2026-12-01T02:17:16.474753155Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 48
+2026-12-01T02:17:16.475054621Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 49
+2026-12-01T02:17:16.475423591Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 50
+2026-12-01T02:17:16.475753485Z 2026/12/01 02:17:16 [notice] 1#1: start worker process 51
+2026-12-01T02:17:21.370186737Z 127.0.0.1 - - [01/Dec/2026:02:17:21 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:17:26.395925134Z 127.0.0.1 - - [01/Dec/2026:02:17:26 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:17:31.420716238Z 127.0.0.1 - - [01/Dec/2026:02:17:31 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:17:36.444145996Z 127.0.0.1 - - [01/Dec/2026:02:17:36 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:17:41.468443491Z 127.0.0.1 - - [01/Dec/2026:02:17:41 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:17:46.493931798Z 127.0.0.1 - - [01/Dec/2026:02:17:46 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:17:51.517797373Z 127.0.0.1 - - [01/Dec/2026:02:17:51 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:17:56.542153555Z 127.0.0.1 - - [01/Dec/2026:02:17:56 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:18:01.567673809Z 127.0.0.1 - - [01/Dec/2026:02:18:01 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:18:06.589960075Z 127.0.0.1 - - [01/Dec/2026:02:18:06 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:18:11.614930070Z 127.0.0.1 - - [01/Dec/2026:02:18:11 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:18:16.642282093Z 127.0.0.1 - - [01/Dec/2026:02:18:16 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:18:21.667780897Z 127.0.0.1 - - [01/Dec/2026:02:18:21 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:18:26.691947670Z 127.0.0.1 - - [01/Dec/2026:02:18:26 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:18:31.716093321Z 127.0.0.1 - - [01/Dec/2026:02:18:31 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:18:36.739959934Z 127.0.0.1 - - [01/Dec/2026:02:18:36 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:18:41.765690619Z 127.0.0.1 - - [01/Dec/2026:02:18:41 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"
+2026-12-01T02:18:46.791983739Z 127.0.0.1 - - [01/Dec/2026:02:18:46 +0000] "GET / HTTP/1.1" 200 2537 "-" "Wget"

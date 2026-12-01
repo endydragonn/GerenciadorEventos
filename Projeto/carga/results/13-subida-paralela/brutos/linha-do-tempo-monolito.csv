@@ -1,0 +1,5 @@
+servico,start_s,started_s,healthy_s,pronto_s
+redpanda,0.696,,5.744,5.744
+db,0.859,,5.890,5.890
+supabase-pooler,6.471,,11.503,11.503
+backend,12.085,16.263,,16.263

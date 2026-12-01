@@ -1,0 +1,224 @@
+2026-12-01T03:06:36.724883283Z 
+2026-12-01T03:06:36.724954478Z   .   ____          _            __ _ _
+2026-12-01T03:06:36.724959049Z  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+2026-12-01T03:06:36.724960979Z ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+2026-12-01T03:06:36.724962949Z  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+2026-12-01T03:06:36.724966049Z   '  |____| .__|_| |_|_| |_\__, | / / / /
+2026-12-01T03:06:36.724969459Z  =========|_|==============|___/=/_/_/_/
+2026-12-01T03:06:36.724971550Z 
+2026-12-01T03:06:36.724973250Z  :: Spring Boot ::                (v3.5.7)
+2026-12-01T03:06:36.724975010Z 
+2026-12-01T03:06:36.840757557Z 2026-12-01T03:06:36.838Z  INFO 1 --- [notification] [           main] c.g.e.n.NotificationApplication          : Starting NotificationApplication v0.0.1-SNAPSHOT using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /app)
+2026-12-01T03:06:36.842279320Z 2026-12-01T03:06:36.841Z  INFO 1 --- [notification] [           main] c.g.e.n.NotificationApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T03:06:39.039817594Z 2026-12-01T03:06:39.039Z  INFO 1 --- [notification] [           main] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+2026-12-01T03:06:39.039843756Z 	auto.include.jmx.reporter = true
+2026-12-01T03:06:39.039846816Z 	bootstrap.controllers = []
+2026-12-01T03:06:39.039849156Z 	bootstrap.servers = [redpanda:9092]
+2026-12-01T03:06:39.039851046Z 	client.dns.lookup = use_all_dns_ips
+2026-12-01T03:06:39.039852886Z 	client.id = notification-admin-0
+2026-12-01T03:06:39.039854617Z 	connections.max.idle.ms = 300000
+2026-12-01T03:06:39.039856397Z 	default.api.timeout.ms = 60000
+2026-12-01T03:06:39.039858127Z 	enable.metrics.push = true
+2026-12-01T03:06:39.039859837Z 	metadata.max.age.ms = 300000
+2026-12-01T03:06:39.039861577Z 	metadata.recovery.strategy = none
+2026-12-01T03:06:39.039863467Z 	metric.reporters = []
+2026-12-01T03:06:39.039865907Z 	metrics.num.samples = 2
+2026-12-01T03:06:39.039867598Z 	metrics.recording.level = INFO
+2026-12-01T03:06:39.039869488Z 	metrics.sample.window.ms = 30000
+2026-12-01T03:06:39.039871268Z 	receive.buffer.bytes = 65536
+2026-12-01T03:06:39.039873138Z 	reconnect.backoff.max.ms = 1000
+2026-12-01T03:06:39.039875038Z 	reconnect.backoff.ms = 50
+2026-12-01T03:06:39.039919622Z 	request.timeout.ms = 30000
+2026-12-01T03:06:39.039922652Z 	retries = 2147483647
+2026-12-01T03:06:39.039924552Z 	retry.backoff.max.ms = 1000
+2026-12-01T03:06:39.039926282Z 	retry.backoff.ms = 100
+2026-12-01T03:06:39.039928082Z 	sasl.client.callback.handler.class = null
+2026-12-01T03:06:39.039929872Z 	sasl.jaas.config = null
+2026-12-01T03:06:39.039931573Z 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+2026-12-01T03:06:39.039933593Z 	sasl.kerberos.min.time.before.relogin = 60000
+2026-12-01T03:06:39.039935393Z 	sasl.kerberos.service.name = null
+2026-12-01T03:06:39.039937123Z 	sasl.kerberos.ticket.renew.jitter = 0.05
+2026-12-01T03:06:39.039938813Z 	sasl.kerberos.ticket.renew.window.factor = 0.8
+2026-12-01T03:06:39.039940553Z 	sasl.login.callback.handler.class = null
+2026-12-01T03:06:39.039942263Z 	sasl.login.class = null
+2026-12-01T03:06:39.039944043Z 	sasl.login.connect.timeout.ms = null
+2026-12-01T03:06:39.039945914Z 	sasl.login.read.timeout.ms = null
+2026-12-01T03:06:39.039947624Z 	sasl.login.refresh.buffer.seconds = 300
+2026-12-01T03:06:39.039949404Z 	sasl.login.refresh.min.period.seconds = 60
+2026-12-01T03:06:39.039951194Z 	sasl.login.refresh.window.factor = 0.8
+2026-12-01T03:06:39.039952934Z 	sasl.login.refresh.window.jitter = 0.05
+2026-12-01T03:06:39.039954804Z 	sasl.login.retry.backoff.max.ms = 10000
+2026-12-01T03:06:39.039956564Z 	sasl.login.retry.backoff.ms = 100
+2026-12-01T03:06:39.039958255Z 	sasl.mechanism = GSSAPI
+2026-12-01T03:06:39.039959985Z 	sasl.oauthbearer.clock.skew.seconds = 30
+2026-12-01T03:06:39.039961705Z 	sasl.oauthbearer.expected.audience = null
+2026-12-01T03:06:39.039963485Z 	sasl.oauthbearer.expected.issuer = null
+2026-12-01T03:06:39.039965165Z 	sasl.oauthbearer.header.urlencode = false
+2026-12-01T03:06:39.039966855Z 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+2026-12-01T03:06:39.039968615Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+2026-12-01T03:06:39.039970435Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+2026-12-01T03:06:39.039996427Z 	sasl.oauthbearer.jwks.endpoint.url = null
+2026-12-01T03:06:39.039998298Z 	sasl.oauthbearer.scope.claim.name = scope
+2026-12-01T03:06:39.039999988Z 	sasl.oauthbearer.sub.claim.name = sub
+2026-12-01T03:06:39.040001698Z 	sasl.oauthbearer.token.endpoint.url = null
+2026-12-01T03:06:39.040003408Z 	security.protocol = PLAINTEXT
+2026-12-01T03:06:39.040005278Z 	security.providers = null
+2026-12-01T03:06:39.040008328Z 	send.buffer.bytes = 131072
+2026-12-01T03:06:39.040010089Z 	socket.connection.setup.timeout.max.ms = 30000
+2026-12-01T03:06:39.040011859Z 	socket.connection.setup.timeout.ms = 10000
+2026-12-01T03:06:39.040013629Z 	ssl.cipher.suites = null
+2026-12-01T03:06:39.040015359Z 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+2026-12-01T03:06:39.040017119Z 	ssl.endpoint.identification.algorithm = https
+2026-12-01T03:06:39.040018709Z 	ssl.engine.factory.class = null
+2026-12-01T03:06:39.040020539Z 	ssl.key.password = null
+2026-12-01T03:06:39.040022339Z 	ssl.keymanager.algorithm = SunX509
+2026-12-01T03:06:39.040024070Z 	ssl.keystore.certificate.chain = null
+2026-12-01T03:06:39.040025770Z 	ssl.keystore.key = null
+2026-12-01T03:06:39.040027480Z 	ssl.keystore.location = null
+2026-12-01T03:06:39.040029210Z 	ssl.keystore.password = null
+2026-12-01T03:06:39.040030880Z 	ssl.keystore.type = JKS
+2026-12-01T03:06:39.040032560Z 	ssl.protocol = TLSv1.3
+2026-12-01T03:06:39.040034240Z 	ssl.provider = null
+2026-12-01T03:06:39.040035921Z 	ssl.secure.random.implementation = null
+2026-12-01T03:06:39.040037611Z 	ssl.trustmanager.algorithm = PKIX
+2026-12-01T03:06:39.040039321Z 	ssl.truststore.certificates = null
+2026-12-01T03:06:39.040041041Z 	ssl.truststore.location = null
+2026-12-01T03:06:39.040042751Z 	ssl.truststore.password = null
+2026-12-01T03:06:39.040044481Z 	ssl.truststore.type = JKS
+2026-12-01T03:06:39.040046211Z 
+2026-12-01T03:06:39.225758894Z 2026-12-01T03:06:39.224Z  INFO 1 --- [notification] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-12-01T03:06:39.225787147Z 2026-12-01T03:06:39.225Z  INFO 1 --- [notification] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-12-01T03:06:39.225795667Z 2026-12-01T03:06:39.225Z  INFO 1 --- [notification] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796094399223
+2026-12-01T03:06:39.778508488Z 2026-12-01T03:06:39.778Z  INFO 1 --- [notification] [ication-admin-0] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for notification-admin-0 unregistered
+2026-12-01T03:06:39.782957159Z 2026-12-01T03:06:39.781Z  INFO 1 --- [notification] [ication-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-01T03:06:39.782980381Z 2026-12-01T03:06:39.782Z  INFO 1 --- [notification] [ication-admin-0] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-01T03:06:39.782982271Z 2026-12-01T03:06:39.782Z  INFO 1 --- [notification] [ication-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-01T03:06:39.882447164Z 2026-12-01T03:06:39.881Z  INFO 1 --- [notification] [           main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+2026-12-01T03:06:39.882471966Z 	allow.auto.create.topics = true
+2026-12-01T03:06:39.882474736Z 	auto.commit.interval.ms = 5000
+2026-12-01T03:06:39.882476377Z 	auto.include.jmx.reporter = true
+2026-12-01T03:06:39.882478597Z 	auto.offset.reset = earliest
+2026-12-01T03:06:39.882480247Z 	bootstrap.servers = [redpanda:9092]
+2026-12-01T03:06:39.882483637Z 	check.crcs = true
+2026-12-01T03:06:39.882485427Z 	client.dns.lookup = use_all_dns_ips
+2026-12-01T03:06:39.882487257Z 	client.id = consumer-notification-1
+2026-12-01T03:06:39.882488897Z 	client.rack = 
+2026-12-01T03:06:39.882490698Z 	connections.max.idle.ms = 540000
+2026-12-01T03:06:39.882492298Z 	default.api.timeout.ms = 60000
+2026-12-01T03:06:39.882493918Z 	enable.auto.commit = false
+2026-12-01T03:06:39.882495538Z 	enable.metrics.push = true
+2026-12-01T03:06:39.882497078Z 	exclude.internal.topics = true
+2026-12-01T03:06:39.882498638Z 	fetch.max.bytes = 52428800
+2026-12-01T03:06:39.882500098Z 	fetch.max.wait.ms = 500
+2026-12-01T03:06:39.882501718Z 	fetch.min.bytes = 1
+2026-12-01T03:06:39.882514469Z 	group.id = notification
+2026-12-01T03:06:39.882516110Z 	group.instance.id = null
+2026-12-01T03:06:39.882517630Z 	group.protocol = classic
+2026-12-01T03:06:39.882519210Z 	group.remote.assignor = null
+2026-12-01T03:06:39.882520820Z 	heartbeat.interval.ms = 3000
+2026-12-01T03:06:39.882522190Z 	interceptor.classes = []
+2026-12-01T03:06:39.882523750Z 	internal.leave.group.on.close = true
+2026-12-01T03:06:39.882525380Z 	internal.throw.on.fetch.stable.offset.unsupported = false
+2026-12-01T03:06:39.882526950Z 	isolation.level = read_uncommitted
+2026-12-01T03:06:39.882528631Z 	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+2026-12-01T03:06:39.882530621Z 	max.partition.fetch.bytes = 1048576
+2026-12-01T03:06:39.882532191Z 	max.poll.interval.ms = 300000
+2026-12-01T03:06:39.882533731Z 	max.poll.records = 10
+2026-12-01T03:06:39.882535251Z 	metadata.max.age.ms = 300000
+2026-12-01T03:06:39.882536731Z 	metadata.recovery.strategy = none
+2026-12-01T03:06:39.882538111Z 	metric.reporters = []
+2026-12-01T03:06:39.882539621Z 	metrics.num.samples = 2
+2026-12-01T03:06:39.882541271Z 	metrics.recording.level = INFO
+2026-12-01T03:06:39.882542872Z 	metrics.sample.window.ms = 30000
+2026-12-01T03:06:39.882544382Z 	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+2026-12-01T03:06:39.882547232Z 	receive.buffer.bytes = 65536
+2026-12-01T03:06:39.882548722Z 	reconnect.backoff.max.ms = 1000
+2026-12-01T03:06:39.882550222Z 	reconnect.backoff.ms = 50
+2026-12-01T03:06:39.882551752Z 	request.timeout.ms = 30000
+2026-12-01T03:06:39.882553212Z 	retry.backoff.max.ms = 1000
+2026-12-01T03:06:39.882554723Z 	retry.backoff.ms = 100
+2026-12-01T03:06:39.882556353Z 	sasl.client.callback.handler.class = null
+2026-12-01T03:06:39.882557833Z 	sasl.jaas.config = null
+2026-12-01T03:06:39.882559443Z 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+2026-12-01T03:06:39.882561013Z 	sasl.kerberos.min.time.before.relogin = 60000
+2026-12-01T03:06:39.882562563Z 	sasl.kerberos.service.name = null
+2026-12-01T03:06:39.882564213Z 	sasl.kerberos.ticket.renew.jitter = 0.05
+2026-12-01T03:06:39.882565683Z 	sasl.kerberos.ticket.renew.window.factor = 0.8
+2026-12-01T03:06:39.882567203Z 	sasl.login.callback.handler.class = null
+2026-12-01T03:06:39.882568784Z 	sasl.login.class = null
+2026-12-01T03:06:39.882570274Z 	sasl.login.connect.timeout.ms = null
+2026-12-01T03:06:39.882571724Z 	sasl.login.read.timeout.ms = null
+2026-12-01T03:06:39.882574134Z 	sasl.login.refresh.buffer.seconds = 300
+2026-12-01T03:06:39.882575624Z 	sasl.login.refresh.min.period.seconds = 60
+2026-12-01T03:06:39.882577144Z 	sasl.login.refresh.window.factor = 0.8
+2026-12-01T03:06:39.882578614Z 	sasl.login.refresh.window.jitter = 0.05
+2026-12-01T03:06:39.882580084Z 	sasl.login.retry.backoff.max.ms = 10000
+2026-12-01T03:06:39.882581545Z 	sasl.login.retry.backoff.ms = 100
+2026-12-01T03:06:39.882606286Z 	sasl.mechanism = GSSAPI
+2026-12-01T03:06:39.882608677Z 	sasl.oauthbearer.clock.skew.seconds = 30
+2026-12-01T03:06:39.882610347Z 	sasl.oauthbearer.expected.audience = null
+2026-12-01T03:06:39.882611977Z 	sasl.oauthbearer.expected.issuer = null
+2026-12-01T03:06:39.882613647Z 	sasl.oauthbearer.header.urlencode = false
+2026-12-01T03:06:39.882615157Z 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+2026-12-01T03:06:39.882618857Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+2026-12-01T03:06:39.882620438Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+2026-12-01T03:06:39.882622128Z 	sasl.oauthbearer.jwks.endpoint.url = null
+2026-12-01T03:06:39.882623658Z 	sasl.oauthbearer.scope.claim.name = scope
+2026-12-01T03:06:39.882625248Z 	sasl.oauthbearer.sub.claim.name = sub
+2026-12-01T03:06:39.882626728Z 	sasl.oauthbearer.token.endpoint.url = null
+2026-12-01T03:06:39.882629958Z 	security.protocol = PLAINTEXT
+2026-12-01T03:06:39.882631478Z 	security.providers = null
+2026-12-01T03:06:39.882632949Z 	send.buffer.bytes = 131072
+2026-12-01T03:06:39.882634349Z 	session.timeout.ms = 45000
+2026-12-01T03:06:39.882635869Z 	socket.connection.setup.timeout.max.ms = 30000
+2026-12-01T03:06:39.882637379Z 	socket.connection.setup.timeout.ms = 10000
+2026-12-01T03:06:39.882638819Z 	ssl.cipher.suites = null
+2026-12-01T03:06:39.882644589Z 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+2026-12-01T03:06:39.882646300Z 	ssl.endpoint.identification.algorithm = https
+2026-12-01T03:06:39.882647910Z 	ssl.engine.factory.class = null
+2026-12-01T03:06:39.882649530Z 	ssl.key.password = null
+2026-12-01T03:06:39.882650950Z 	ssl.keymanager.algorithm = SunX509
+2026-12-01T03:06:39.882652450Z 	ssl.keystore.certificate.chain = null
+2026-12-01T03:06:39.882653950Z 	ssl.keystore.key = null
+2026-12-01T03:06:39.882655560Z 	ssl.keystore.location = null
+2026-12-01T03:06:39.882657090Z 	ssl.keystore.password = null
+2026-12-01T03:06:39.882658660Z 	ssl.keystore.type = JKS
+2026-12-01T03:06:39.882660121Z 	ssl.protocol = TLSv1.3
+2026-12-01T03:06:39.882661561Z 	ssl.provider = null
+2026-12-01T03:06:39.882663081Z 	ssl.secure.random.implementation = null
+2026-12-01T03:06:39.882664671Z 	ssl.trustmanager.algorithm = PKIX
+2026-12-01T03:06:39.882666271Z 	ssl.truststore.certificates = null
+2026-12-01T03:06:39.882667671Z 	ssl.truststore.location = null
+2026-12-01T03:06:39.882669111Z 	ssl.truststore.password = null
+2026-12-01T03:06:39.882670631Z 	ssl.truststore.type = JKS
+2026-12-01T03:06:39.882672122Z 	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+2026-12-01T03:06:39.882673812Z 
+2026-12-01T03:06:39.983380946Z 2026-12-01T03:06:39.981Z  INFO 1 --- [notification] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-01T03:06:40.040937076Z 2026-12-01T03:06:40.040Z  INFO 1 --- [notification] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-12-01T03:06:40.041009857Z 2026-12-01T03:06:40.040Z  INFO 1 --- [notification] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-12-01T03:06:40.041084808Z 2026-12-01T03:06:40.040Z  INFO 1 --- [notification] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796094400040
+2026-12-01T03:06:40.043470411Z 2026-12-01T03:06:40.043Z  INFO 1 --- [notification] [           main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-notification-1, groupId=notification] Subscribed to topic(s): identity.notification
+2026-12-01T03:06:40.056762558Z 2026-12-01T03:06:40.056Z  INFO 1 --- [notification] [           main] c.g.e.n.NotificationApplication          : Started NotificationApplication in 4.182 seconds (process running for 4.652)
+2026-12-01T03:06:40.060798447Z 2026-12-01T03:06:40.060Z  INFO 1 --- [notification] [ion-email-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-notification-1, groupId=notification] Cluster ID: redpanda.bb8b18d5-fefe-492a-a97b-4e22e8e505d7
+2026-12-01T03:06:40.065578281Z 2026-12-01T03:06:40.065Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-notification-1, groupId=notification] Discovered group coordinator redpanda:9092 (id: 2147483647 rack: null)
+2026-12-01T03:06:40.067980486Z 2026-12-01T03:06:40.067Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-notification-1, groupId=notification] (Re-)joining group
+2026-12-01T03:06:40.084146042Z 2026-12-01T03:06:40.083Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-notification-1, groupId=notification] Request joining group due to: need to re-join with the given member-id: consumer-notification-1-4bc909d1-f0f1-49d2-aa75-6a9880d70e9f
+2026-12-01T03:06:40.088553132Z 2026-12-01T03:06:40.088Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-notification-1, groupId=notification] (Re-)joining group
+2026-12-01T03:06:40.091790939Z 2026-12-01T03:06:40.091Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-notification-1, groupId=notification] Successfully joined group with generation Generation{generationId=1, memberId='consumer-notification-1-4bc909d1-f0f1-49d2-aa75-6a9880d70e9f', protocol='range'}
+2026-12-01T03:06:40.102948473Z 2026-12-01T03:06:40.102Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-notification-1, groupId=notification] Finished assignment for group at generation 1: {consumer-notification-1-4bc909d1-f0f1-49d2-aa75-6a9880d70e9f=Assignment(partitions=[identity.notification-0])}
+2026-12-01T03:06:40.108520050Z 2026-12-01T03:06:40.107Z  INFO 1 --- [notification] [ | notification] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-notification-1, groupId=notification] Successfully synced group in generation Generation{generationId=1, memberId='consumer-notification-1-4bc909d1-f0f1-49d2-aa75-6a9880d70e9f', protocol='range'}
+2026-12-01T03:06:40.110040416Z 2026-12-01T03:06:40.109Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-notification-1, groupId=notification] Notifying assignor about the new Assignment(partitions=[identity.notification-0])
+2026-12-01T03:06:40.112481713Z 2026-12-01T03:06:40.112Z  INFO 1 --- [notification] [ion-email-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-notification-1, groupId=notification] Adding newly assigned partitions: identity.notification-0
+2026-12-01T03:06:40.123678240Z 2026-12-01T03:06:40.122Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition identity.notification-0 to the committed offset FetchPosition{offset=0, offsetEpoch=Optional[1], currentLeader=LeaderAndEpoch{leader=Optional[redpanda:9092 (id: 0 rack: null)], epoch=1}}
+2026-12-01T03:06:40.134796051Z 2026-12-01T03:06:40.133Z  INFO 1 --- [notification] [ion-email-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : notification: partitions assigned: [identity.notification-0]
+2026-12-01T03:08:58.127690922Z 2026-12-01T03:08:58.125Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-notification-1, groupId=notification] Request joining group due to: group is already rebalancing
+2026-12-01T03:08:58.138258658Z 2026-12-01T03:08:58.135Z  INFO 1 --- [notification] [ion-email-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-notification-1, groupId=notification] Revoke previously assigned partitions identity.notification-0
+2026-12-01T03:08:58.138284970Z 2026-12-01T03:08:58.136Z  INFO 1 --- [notification] [ion-email-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : notification: partitions revoked: [identity.notification-0]
+2026-12-01T03:08:58.138289120Z 2026-12-01T03:08:58.137Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-notification-1, groupId=notification] (Re-)joining group
+2026-12-01T03:08:58.141825934Z 2026-12-01T03:08:58.141Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-notification-1, groupId=notification] Successfully joined group with generation Generation{generationId=2, memberId='consumer-notification-1-4bc909d1-f0f1-49d2-aa75-6a9880d70e9f', protocol='range'}
+2026-12-01T03:08:58.143095756Z 2026-12-01T03:08:58.142Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-notification-1, groupId=notification] Finished assignment for group at generation 2: {consumer-notification-1-4bc909d1-f0f1-49d2-aa75-6a9880d70e9f=Assignment(partitions=[identity.notification-0]), consumer-notification-1-8753bb44-959e-4c2d-b056-6f3a7cae5180=Assignment(partitions=[])}
+2026-12-01T03:08:58.144904229Z 2026-12-01T03:08:58.144Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-notification-1, groupId=notification] Successfully synced group in generation Generation{generationId=2, memberId='consumer-notification-1-4bc909d1-f0f1-49d2-aa75-6a9880d70e9f', protocol='range'}
+2026-12-01T03:08:58.148780980Z 2026-12-01T03:08:58.148Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-notification-1, groupId=notification] Notifying assignor about the new Assignment(partitions=[identity.notification-0])
+2026-12-01T03:08:58.148870677Z 2026-12-01T03:08:58.148Z  INFO 1 --- [notification] [ion-email-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-notification-1, groupId=notification] Adding newly assigned partitions: identity.notification-0
+2026-12-01T03:08:58.150037383Z 2026-12-01T03:08:58.149Z  INFO 1 --- [notification] [ion-email-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition identity.notification-0 to the committed offset FetchPosition{offset=0, offsetEpoch=Optional[1], currentLeader=LeaderAndEpoch{leader=Optional[redpanda:9092 (id: 0 rack: null)], epoch=1}}
+2026-12-01T03:08:58.491192142Z 2026-12-01T03:08:58.490Z  INFO 1 --- [notification] [ion-email-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : notification: partitions assigned: [identity.notification-0]

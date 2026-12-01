@@ -1,0 +1,128 @@
+1796094387689771508,gerenciador-consumo-rabbitmq-1,start
+1796094387819159700,gerenciador-consumo-redis-1,start
+1796094387931624193,gerenciador-consumo-mailpit-1,start
+1796094388105669919,gerenciador-consumo-db-1,start
+1796094388228322396,gerenciador-consumo-redpanda-1,start
+1796094388849702607,gerenciador-consumo-redis-1,health_status: healthy
+1796094388970363474,gerenciador-consumo-mailpit-1,health_status: healthy
+1796094389290183519,gerenciador-consumo-redpanda-1,health_status: healthy
+1796094389856967403,gerenciador-consumo-notification-seek-1,start
+1796094389992683074,gerenciador-consumo-stock-seek-1,start
+1796094390363260676,gerenciador-consumo-rabbitmq-1,health_status: healthy
+1796094390472309166,gerenciador-consumo-stock-seek-1,die
+1796094390508707889,gerenciador-consumo-notification-seek-1,die
+1796094390956084210,gerenciador-consumo-admission-1,start
+1796094391215493893,gerenciador-consumo-db-1,health_status: healthy
+1796094391770566287,gerenciador-consumo-supabase-pooler-1,start
+1796094395014850957,gerenciador-consumo-supabase-pooler-1,health_status: healthy
+1796094395081341667,gerenciador-consumo-admission-1,health_status: healthy
+1796094395403995011,gerenciador-consumo-notification-1,start
+1796094395554981261,gerenciador-consumo-reservation-1,start
+1796094395722550771,gerenciador-consumo-catalog-1,start
+1796094395908626925,gerenciador-consumo-identity-1,start
+1796094396085991187,gerenciador-consumo-backend-1,start
+1796094396269307407,gerenciador-consumo-stock-1,start
+1796094399637376524,gerenciador-consumo-notification-1,health_status: healthy
+1796094402963194027,gerenciador-consumo-reservation-1,health_status: healthy
+1796094403131838626,gerenciador-consumo-catalog-1,health_status: healthy
+1796094403698136783,gerenciador-consumo-stock-1,health_status: healthy
+1796094404310791759,gerenciador-consumo-identity-1,health_status: healthy
+1796094405655117213,gerenciador-consumo-backend-1,health_status: healthy
+1796094406208031126,gerenciador-consumo-frontend-1,start
+1796094407233383299,gerenciador-consumo-frontend-1,health_status: healthy
+1796094529880819956,gerenciador-consumo-admission-2,start
+1796094530016872263,gerenciador-consumo-backend-2,start
+1796094530158774675,gerenciador-consumo-notification-2,start
+1796094530323200896,gerenciador-consumo-identity-2,start
+1796094530528231641,gerenciador-consumo-reservation-2,start
+1796094530688964273,gerenciador-consumo-catalog-2,start
+1796094535460890685,gerenciador-consumo-notification-2,health_status: healthy
+1796094538194368162,gerenciador-consumo-catalog-2,health_status: healthy
+1796094538352321859,gerenciador-consumo-admission-2,health_status: healthy
+1796094538862439546,gerenciador-consumo-identity-2,health_status: healthy
+1796094539101471364,gerenciador-consumo-reservation-2,health_status: healthy
+1796094539611062337,gerenciador-consumo-backend-2,health_status: healthy
+1796094675782289925,gerenciador-consumo-redis-1,die
+1796094676387297667,gerenciador-consumo-db-1,die
+1796094676448916480,gerenciador-consumo-mailpit-1,die
+1796094676573591349,gerenciador-consumo-rabbitmq-1,die
+1796094676611360603,gerenciador-consumo-supabase-pooler-1,die
+1796094676664871954,gerenciador-consumo-frontend-1,die
+1796094676729729570,gerenciador-consumo-catalog-1,die
+1796094676834420871,gerenciador-consumo-backend-1,die
+1796094676902016061,gerenciador-consumo-notification-1,die
+1796094676957577220,gerenciador-consumo-admission-1,die
+1796094677039593285,gerenciador-consumo-stock-1,die
+1796094677101823596,gerenciador-consumo-notification-2,die
+1796094677175651201,gerenciador-consumo-identity-1,die
+1796094677241632675,gerenciador-consumo-redpanda-1,die
+1796094677319291599,gerenciador-consumo-reservation-1,die
+1796094677452497033,gerenciador-consumo-reservation-2,die
+1796094677540169062,gerenciador-consumo-identity-2,die
+1796094677616621056,gerenciador-consumo-catalog-2,die
+1796094677745124673,gerenciador-consumo-backend-2,die
+1796094677796363933,gerenciador-consumo-admission-2,die
+1796094994604534673,gerenciador-consumo-db-1,start
+1796094994723635118,gerenciador-consumo-redpanda-1,start
+1796094994844903593,gerenciador-consumo-rabbitmq-1,start
+1796094994983043709,gerenciador-consumo-redis-1,start
+1796094995106520562,gerenciador-consumo-mailpit-1,start
+1796094995793273499,gerenciador-consumo-redpanda-1,health_status: healthy
+1796094996016634128,gerenciador-consumo-redis-1,health_status: healthy
+1796094996145300853,gerenciador-consumo-mailpit-1,health_status: healthy
+1796094996355859607,gerenciador-consumo-notification-seek-1,start
+1796094996484630382,gerenciador-consumo-stock-seek-1,start
+1796094996969650418,gerenciador-consumo-notification-seek-1,die
+1796094997017895646,gerenciador-consumo-stock-seek-1,die
+1796094997470206582,gerenciador-consumo-rabbitmq-1,health_status: healthy
+1796094997635858922,gerenciador-consumo-admission-1,start
+1796094997711534377,gerenciador-consumo-db-1,health_status: healthy
+1796094998246764155,gerenciador-consumo-supabase-pooler-1,start
+1796095000429996862,gerenciador-consumo-supabase-pooler-1,health_status: healthy
+1796095000903127291,gerenciador-consumo-identity-1,start
+1796095001083282781,gerenciador-consumo-backend-1,start
+1796095001295224342,gerenciador-consumo-notification-1,start
+1796095001524499127,gerenciador-consumo-catalog-1,start
+1796095001715390535,gerenciador-consumo-stock-1,start
+1796095001929461482,gerenciador-consumo-reservation-1,start
+1796095002855884881,gerenciador-consumo-admission-1,health_status: healthy
+1796095006591693694,gerenciador-consumo-notification-1,health_status: healthy
+1796095009096001034,gerenciador-consumo-stock-1,health_status: healthy
+1796095009433319844,gerenciador-consumo-identity-1,health_status: healthy
+1796095010146616425,gerenciador-consumo-catalog-1,health_status: healthy
+1796095010331861981,gerenciador-consumo-reservation-1,health_status: healthy
+1796095011674431716,gerenciador-consumo-backend-1,health_status: healthy
+1796095012218811074,gerenciador-consumo-frontend-1,start
+1796095013245460519,gerenciador-consumo-frontend-1,health_status: healthy
+1796095135957022253,gerenciador-consumo-admission-2,start
+1796095136103415144,gerenciador-consumo-catalog-2,start
+1796095136244583253,gerenciador-consumo-reservation-2,start
+1796095136403559064,gerenciador-consumo-backend-2,start
+1796095136582338642,gerenciador-consumo-notification-2,start
+1796095136844090088,gerenciador-consumo-identity-2,start
+1796095143046274183,gerenciador-consumo-notification-2,health_status: healthy
+1796095144386325858,gerenciador-consumo-admission-2,health_status: healthy
+1796095144558316118,gerenciador-consumo-catalog-2,health_status: healthy
+1796095145771024837,gerenciador-consumo-reservation-2,health_status: healthy
+1796095146315647450,gerenciador-consumo-identity-2,health_status: healthy
+1796095147076098912,gerenciador-consumo-backend-2,health_status: healthy
+1796095283131732239,gerenciador-consumo-redis-1,die
+1796095283394122495,gerenciador-consumo-notification-1,die
+1796095283941566942,gerenciador-consumo-db-1,die
+1796095284024204168,gerenciador-consumo-supabase-pooler-1,die
+1796095284127480961,gerenciador-consumo-frontend-1,die
+1796095284226945338,gerenciador-consumo-notification-2,die
+1796095284284914762,gerenciador-consumo-reservation-2,die
+1796095284341619189,gerenciador-consumo-backend-2,die
+1796095284402958876,gerenciador-consumo-mailpit-1,die
+1796095284516053744,gerenciador-consumo-admission-2,die
+1796095284596803463,gerenciador-consumo-rabbitmq-1,die
+1796095284667451831,gerenciador-consumo-identity-1,die
+1796095284721809484,gerenciador-consumo-backend-1,die
+1796095284842384390,gerenciador-consumo-catalog-2,die
+1796095284942553572,gerenciador-consumo-admission-1,die
+1796095285062111312,gerenciador-consumo-catalog-1,die
+1796095285119064579,gerenciador-consumo-redpanda-1,die
+1796095285175543978,gerenciador-consumo-stock-1,die
+1796095285253327015,gerenciador-consumo-reservation-1,die
+1796095285306819322,gerenciador-consumo-identity-2,die

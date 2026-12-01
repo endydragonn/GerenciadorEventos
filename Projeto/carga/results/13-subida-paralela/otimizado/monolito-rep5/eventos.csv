@@ -1,0 +1,13 @@
+1796095322696234041,gerenciador-consumo-mono-db-1,start
+1796095322818626705,gerenciador-consumo-mono-redpanda-1,start
+1796095323867606227,gerenciador-consumo-mono-redpanda-1,health_status: healthy
+1796095324753855323,gerenciador-consumo-mono-db-1,health_status: healthy
+1796095325308118787,gerenciador-consumo-mono-supabase-pooler-1,start
+1796095328400368579,gerenciador-consumo-mono-supabase-pooler-1,health_status: healthy
+1796095328931331251,gerenciador-consumo-mono-backend-1,start
+1796095446461473306,gerenciador-consumo-mono-backend-2,start
+1796095563471718834,gerenciador-consumo-mono-db-1,die
+1796095563586577887,gerenciador-consumo-mono-backend-1,die
+1796095563641441638,gerenciador-consumo-mono-redpanda-1,die
+1796095563749599837,gerenciador-consumo-mono-supabase-pooler-1,die
+1796095563824137626,gerenciador-consumo-mono-backend-2,die

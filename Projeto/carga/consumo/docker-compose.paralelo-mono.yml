@@ -1,0 +1,14 @@
+# Override da subida em paralelo (carga/consumo/medir-subida-paralela.sh, fase `monolito`), aplicado DEPOIS do
+# docker-compose.consumo-mono.yml. O compose do monólito é histórico (2980675) e não muda; este override só dá a ele o mesmo
+# `start_interval` que o compose atual ganhou na etapa 13 (healthcheck a cada 1 s durante o start_period), para a comparação
+# com os microsserviços ser justa. O backend pré-#32 não tem healthcheck (o pronto dele é o "Started" do log).
+services:
+  db:
+    healthcheck:
+      start_interval: 1s
+  redpanda:
+    healthcheck:
+      start_interval: 1s
+  supabase-pooler:
+    healthcheck:
+      start_interval: 1s

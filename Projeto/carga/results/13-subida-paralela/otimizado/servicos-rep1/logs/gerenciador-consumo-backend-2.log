@@ -1,0 +1,44 @@
+2026-12-01T02:36:45.749284310Z 
+2026-12-01T02:36:45.749334324Z   .   ____          _            __ _ _
+2026-12-01T02:36:45.749337494Z  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+2026-12-01T02:36:45.749339445Z ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+2026-12-01T02:36:45.749341305Z  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+2026-12-01T02:36:45.749343055Z   '  |____| .__|_| |_|_| |_\__, | / / / /
+2026-12-01T02:36:45.749344725Z  =========|_|==============|___/=/_/_/_/
+2026-12-01T02:36:45.749346315Z 
+2026-12-01T02:36:45.751640621Z  :: Spring Boot ::                (v3.5.7)
+2026-12-01T02:36:45.751660903Z 
+2026-12-01T02:36:45.886892694Z 2026-12-01T02:36:45.884Z  INFO 1 --- [GerenciadorEventos] [           main] com.gerenciador.eventos.Main             : Starting Main v0.0.1-SNAPSHOT using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /app)
+2026-12-01T02:36:45.888248186Z 2026-12-01T02:36:45.887Z  INFO 1 --- [GerenciadorEventos] [           main] com.gerenciador.eventos.Main             : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T02:36:48.391620604Z 2026-12-01T02:36:48.388Z  INFO 1 --- [GerenciadorEventos] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-01T02:36:48.448215826Z 2026-12-01T02:36:48.447Z  INFO 1 --- [GerenciadorEventos] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 37 ms. Found 0 JPA repository interfaces.
+2026-12-01T02:36:49.608228995Z 2026-12-01T02:36:49.607Z  INFO 1 --- [GerenciadorEventos] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-12-01T02:36:49.633412919Z 2026-12-01T02:36:49.632Z  INFO 1 --- [GerenciadorEventos] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T02:36:49.633946523Z 2026-12-01T02:36:49.633Z  INFO 1 --- [GerenciadorEventos] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-01T02:36:49.678533187Z 2026-12-01T02:36:49.677Z  INFO 1 --- [GerenciadorEventos] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-01T02:36:49.680143701Z 2026-12-01T02:36:49.679Z  INFO 1 --- [GerenciadorEventos] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3604 ms
+2026-12-01T02:36:50.867849720Z 2026-12-01T02:36:50.865Z  INFO 1 --- [GerenciadorEventos] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-01T02:36:51.036368924Z 2026-12-01T02:36:51.035Z  INFO 1 --- [GerenciadorEventos] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2026-12-01T02:36:51.080294734Z 2026-12-01T02:36:51.079Z  INFO 1 --- [GerenciadorEventos] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-01T02:36:51.633322926Z 2026-12-01T02:36:51.630Z  INFO 1 --- [GerenciadorEventos] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-01T02:36:51.717061555Z 2026-12-01T02:36:51.716Z  INFO 1 --- [GerenciadorEventos] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-01T02:36:52.025391955Z 2026-12-01T02:36:52.024Z  INFO 1 --- [GerenciadorEventos] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3c8fe8ad
+2026-12-01T02:36:52.027467677Z 2026-12-01T02:36:52.027Z  INFO 1 --- [GerenciadorEventos] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-01T02:36:52.083356717Z 2026-12-01T02:36:52.082Z  WARN 1 --- [GerenciadorEventos] [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-01T02:36:52.130600582Z 2026-12-01T02:36:52.128Z  INFO 1 --- [GerenciadorEventos] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-01T02:36:52.130628424Z 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+2026-12-01T02:36:52.130631944Z 	Database driver: undefined/unknown
+2026-12-01T02:36:52.130634834Z 	Database version: 17.6
+2026-12-01T02:36:52.130657106Z 	Autocommit mode: undefined/unknown
+2026-12-01T02:36:52.130658986Z 	Isolation level: undefined/unknown
+2026-12-01T02:36:52.130660697Z 	Minimum pool size: undefined/unknown
+2026-12-01T02:36:52.130662317Z 	Maximum pool size: undefined/unknown
+2026-12-01T02:36:52.600857992Z 2026-12-01T02:36:52.600Z  INFO 1 --- [GerenciadorEventos] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-01T02:36:52.606611208Z 2026-12-01T02:36:52.606Z  INFO 1 --- [GerenciadorEventos] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-01T02:36:53.184663373Z 2026-12-01T02:36:53.180Z  WARN 1 --- [GerenciadorEventos] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-01T02:36:54.025207083Z 2026-12-01T02:36:54.024Z  INFO 1 --- [GerenciadorEventos] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-01T02:36:54.611750631Z 2026-12-01T02:36:54.611Z  INFO 1 --- [GerenciadorEventos] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-12-01T02:36:54.629490775Z 2026-12-01T02:36:54.629Z  INFO 1 --- [GerenciadorEventos] [           main] com.gerenciador.eventos.Main             : Started Main in 9.55 seconds (process running for 10.014)
+2026-12-01T02:36:55.150060283Z 2026-12-01T02:36:55.149Z  INFO 1 --- [GerenciadorEventos] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01T02:36:55.150195324Z 2026-12-01T02:36:55.149Z  INFO 1 --- [GerenciadorEventos] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-01T02:36:55.151018853Z 2026-12-01T02:36:55.150Z  INFO 1 --- [GerenciadorEventos] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms

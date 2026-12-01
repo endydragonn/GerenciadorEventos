@@ -1,0 +1,57 @@
+[22:50:27] fase=servicos rep=1 project=gerenciador-consumo saída=carga/results/13-subida-paralela/brutos/servicos-rep1
+[22:50:29] passo vazio
+[22:50:29]   assentando 60s e medindo 30s (vazio)
+[22:52:05] bloco: up -d --wait db supabase-pooler redpanda redis rabbitmq mailpit identity catalog stock reservation admission notification backend frontend
+[22:52:56]   bloco: --wait em 34.864 s; todos os Java com Started em 40.695 s
+[22:53:04]   assentando 60s e medindo 30s (bloco)
+[22:54:41] mais1: up -d --wait --no-deps --no-recreate --scale identity=2 --scale catalog=2 --scale reservation=2 --scale admission=2 --scale notification=2 --scale backend=2 identity catalog reservation admission notification backend
+[22:55:18]   mais1: --wait em 17.536 s; todos os Java com Started em 26.320 s
+[22:55:21]   assentando 60s e medindo 30s (mais1)
+[22:57:13] fim: carga/results/13-subida-paralela/brutos/servicos-rep1
+[22:58:19] fase=monolito rep=1 project=gerenciador-consumo-mono saída=carga/results/13-subida-paralela/brutos/monolito-rep1
+[22:58:21] passo vazio
+[22:58:21]   assentando 60s e medindo 30s (vazio)
+[22:59:57] bloco: up -d --wait db supabase-pooler redpanda backend
+[23:00:25]   bloco: --wait em 12.836 s; todos os Java com Started em 17.028 s
+[23:00:27]   assentando 60s e medindo 30s (bloco)
+[23:02:04] mais1: up -d --wait --no-deps --no-recreate --scale backend=2 backend
+[23:02:21]   mais1: --wait em 1.170 s; todos os Java com Started em 6.298 s
+[23:02:22]   assentando 60s e medindo 30s (mais1)
+[23:04:01] fim: carga/results/13-subida-paralela/brutos/monolito-rep1
+[23:05:08] fase=servicos rep=2 project=gerenciador-consumo saída=carga/results/13-subida-paralela/brutos/servicos-rep2
+[23:05:12] bloco: up -d --wait db supabase-pooler redpanda redis rabbitmq mailpit identity catalog stock reservation admission notification backend frontend
+[23:06:02]   bloco: --wait em 34.363 s; todos os Java com Started em 40.162 s
+[23:06:10]   assentando 60s e medindo 30s (bloco)
+[23:07:47] mais1: up -d --wait --no-deps --no-recreate --scale identity=2 --scale catalog=2 --scale reservation=2 --scale admission=2 --scale notification=2 --scale backend=2 identity catalog reservation admission notification backend
+[23:08:24]   mais1: --wait em 17.723 s; todos os Java com Started em 26.500 s
+[23:08:28]   assentando 60s e medindo 30s (mais1)
+[23:10:20] fim: carga/results/13-subida-paralela/brutos/servicos-rep2
+[23:11:26] fase=monolito rep=2 project=gerenciador-consumo-mono saída=carga/results/13-subida-paralela/brutos/monolito-rep2
+[23:11:29] bloco: up -d --wait db supabase-pooler redpanda backend
+[23:11:59]   bloco: --wait em 12.841 s; todos os Java com Started em 19.511 s
+[23:12:02]   assentando 60s e medindo 30s (bloco)
+[23:13:38] mais1: up -d --wait --no-deps --no-recreate --scale backend=2 backend
+[23:13:55]   mais1: --wait em 1.166 s; todos os Java com Started em 6.404 s
+[23:13:56]   assentando 60s e medindo 30s (mais1)
+[23:15:35] fim: carga/results/13-subida-paralela/brutos/monolito-rep2
+[23:16:43] fase=servicos rep=3 project=gerenciador-consumo saída=carga/results/13-subida-paralela/brutos/servicos-rep3
+[23:16:46] bloco: up -d --wait db supabase-pooler redpanda redis rabbitmq mailpit identity catalog stock reservation admission notification backend frontend
+[23:17:38]   bloco: --wait em 35.058 s; todos os Java com Started em 40.908 s
+[23:17:45]   assentando 60s e medindo 30s (bloco)
+error: no such object: bca50d81213e21688893deec3151a2f7d338b1b0f7156f58d2e6f660a555f296
+error: no such object: bca50d81213e21688893deec3151a2f7d338b1b0f7156f58d2e6f660a555f296
+error: no such object: 1062d73806f7ef174dfc2b373dd847d1efd656ccccebbcf773431fea1c1182cb
+error: no such object: 1062d73806f7ef174dfc2b373dd847d1efd656ccccebbcf773431fea1c1182cb
+error: no such object: 8826beb4e83d5bca84a5d649ddb77dc89e5dce97d09059d0e6586fcab43faacc
+error: no such object: 8826beb4e83d5bca84a5d649ddb77dc89e5dce97d09059d0e6586fcab43faacc
+error: no such object: 7b16be0280e1adf79325ee7f6b04d38b3c9defa2fc67679efd7da70fa28ef9f3
+error: no such object: 7b16be0280e1adf79325ee7f6b04d38b3c9defa2fc67679efd7da70fa28ef9f3
+error: no such object: b256a8f327c43843f6ebfccb2c9a74c618f9f6bf14ed2e3d92562a43e7b5611c
+error: no such object: b256a8f327c43843f6ebfccb2c9a74c618f9f6bf14ed2e3d92562a43e7b5611c
+error: no such object: 8d2b3186748f8f2dc12859f046a1d45ddb8338287c27c26492303dccc3e99913
+error: no such object: 8d2b3186748f8f2dc12859f046a1d45ddb8338287c27c26492303dccc3e99913
+Terminated                 docker exec "$AMOSTRADOR" sh -c 'for p in '"$args"'; do c=${p%%=*}; d=${p#*=}; [ -f $d/cpu.stat ] || continue
+    u=$(awk "/^usage_usec/{print \$2}" $d/cpu.stat); m=$(cat $d/memory.current); a=$(awk "/^anon /{print \$2}" $d/memory.stat)
+    echo "$c $u $m $a"; done
+    awk "/^MemTotal/{t=\$2} /^MemAvailable/{a=\$2} END{print \"VM\", 0, (t-a)*1024, 0}" /proc/meminfo'
+mv: cannot move 'carga/results/13-subida-paralela/brutos/servicos-rep3' to 'carga/results/13-subida-paralela/brutos/descartados/servicos-rep3-231900': Permission denied

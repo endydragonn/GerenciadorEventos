@@ -1,0 +1,22 @@
+2026-12-01T01:42:42.519536356Z 
+2026-12-01T01:42:42.519583491Z   .   ____          _            __ _ _
+2026-12-01T01:42:42.519586002Z  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+2026-12-01T01:42:42.519587502Z ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+2026-12-01T01:42:42.519589162Z  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+2026-12-01T01:42:42.519590622Z   '  |____| .__|_| |_|_| |_\__, | / / / /
+2026-12-01T01:42:42.519592032Z  =========|_|==============|___/=/_/_/_/
+2026-12-01T01:42:42.519593572Z 
+2026-12-01T01:42:42.519594992Z  :: Spring Boot ::                (v3.5.7)
+2026-12-01T01:42:42.519596453Z 
+2026-12-01T01:42:42.609836280Z 2026-12-01T01:42:42.607Z  INFO 1 --- [catalog] [           main] c.g.eventos.catalog.CatalogApplication   : Starting CatalogApplication v0.0.1-SNAPSHOT using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /app)
+2026-12-01T01:42:42.613966491Z 2026-12-01T01:42:42.613Z  INFO 1 --- [catalog] [           main] c.g.eventos.catalog.CatalogApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T01:42:44.790965118Z 2026-12-01T01:42:44.790Z  INFO 1 --- [catalog] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+2026-12-01T01:42:44.800558827Z 2026-12-01T01:42:44.800Z  INFO 1 --- [catalog] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T01:42:44.800728460Z 2026-12-01T01:42:44.800Z  INFO 1 --- [catalog] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-01T01:42:44.822585873Z 2026-12-01T01:42:44.821Z  INFO 1 --- [catalog] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-01T01:42:44.823138422Z 2026-12-01T01:42:44.822Z  INFO 1 --- [catalog] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2120 ms
+2026-12-01T01:42:46.497990672Z 2026-12-01T01:42:46.496Z  INFO 1 --- [catalog] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
+2026-12-01T01:42:46.536662127Z 2026-12-01T01:42:46.535Z  INFO 1 --- [catalog] [           main] c.g.eventos.catalog.CatalogApplication   : Started CatalogApplication in 4.557 seconds (process running for 4.977)
+2026-12-01T01:42:46.595310185Z 2026-12-01T01:42:46.594Z  INFO 1 --- [catalog] [   scheduling-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-01T01:42:46.908623927Z 2026-12-01T01:42:46.907Z  INFO 1 --- [catalog] [   scheduling-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6f07bd15
+2026-12-01T01:42:46.914820609Z 2026-12-01T01:42:46.914Z  INFO 1 --- [catalog] [   scheduling-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.

@@ -1,0 +1,257 @@
+2026-12-01T01:52:12.677713146Z Setting RLIMIT_NOFILE to 100000
+2026-12-01T01:52:13.519976741Z 01:52:13.518 [info] == Running 20230125140723 Supavisor.Repo.Migrations.CreateTenants.change/0 forward
+2026-12-01T01:52:13.520001203Z 01:52:13.519 [info] create table _supavisor.tenants
+2026-12-01T01:52:13.522409826Z 01:52:13.522 [info] create index _supavisor.tenants_external_id_index
+2026-12-01T01:52:13.524001488Z 01:52:13.523 [info] == Migrated 20230125140723 in 0.0s
+2026-12-01T01:52:13.547876306Z 01:52:13.547 [info] == Running 20230418151441 Supavisor.Repo.Migrations.CreateUsers.change/0 forward
+2026-12-01T01:52:13.547888277Z 01:52:13.547 [info] create table _supavisor.users
+2026-12-01T01:52:13.549552160Z 01:52:13.549 [info] create index _supavisor.users_db_user_alias_tenant_external_id_mode_type_index
+2026-12-01T01:52:13.550033050Z 01:52:13.549 [info] == Migrated 20230418151441 in 0.0s
+2026-12-01T01:52:13.551777074Z 01:52:13.551 [info] == Running 20230502101623 Supavisor.Repo.Migrations.AddTimeoutToUsers.up/0 forward
+2026-12-01T01:52:13.551783284Z 01:52:13.551 [info] alter table _supavisor.users
+2026-12-01T01:52:13.552444843Z 01:52:13.552 [info] == Migrated 20230502101623 in 0.0s
+2026-12-01T01:52:13.554033525Z 01:52:13.553 [info] == Running 20230601125553 Supavisor.Repo.Migrations.AddTenantDefaultPS.up/0 forward
+2026-12-01T01:52:13.554040485Z 01:52:13.553 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.554395410Z 01:52:13.554 [info] == Migrated 20230601125553 in 0.0s
+2026-12-01T01:52:13.555969410Z 01:52:13.555 [info] == Running 20230619091028 Supavisor.Repo.Migrations.AddTenantIpVersion.up/0 forward
+2026-12-01T01:52:13.555975090Z 01:52:13.555 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.556495103Z 01:52:13.556 [info] create check constraint ip_version_values on table _supavisor.tenants
+2026-12-01T01:52:13.557062310Z 01:52:13.556 [info] == Migrated 20230619091028 in 0.0s
+2026-12-01T01:52:13.558587656Z 01:52:13.558 [info] == Running 20230705154938 Supavisor.Repo.Migrations.AddUpstreamSslOpts.up/0 forward
+2026-12-01T01:52:13.558594587Z 01:52:13.558 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.559103339Z 01:52:13.558 [info] create check constraint upstream_verify_values on table _supavisor.tenants
+2026-12-01T01:52:13.559531974Z 01:52:13.559 [info] create check constraint upstream_constraints on table _supavisor.tenants
+2026-12-01T01:52:13.559948458Z 01:52:13.559 [info] == Migrated 20230705154938 in 0.0s
+2026-12-01T01:52:13.561530359Z 01:52:13.561 [info] == Running 20230711142028 Supavisor.Repo.Migrations.AddEnforceSsl.up/0 forward
+2026-12-01T01:52:13.561536969Z 01:52:13.561 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.561990176Z 01:52:13.561 [info] == Migrated 20230711142028 in 0.0s
+2026-12-01T01:52:13.563513442Z 01:52:13.563 [info] == Running 20230714153019 Supavisor.Repo.Migrations.AddAuthQuery.up/0 forward
+2026-12-01T01:52:13.563518842Z 01:52:13.563 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.564298706Z 01:52:13.563 [info] create check constraint auth_query_constraints on table _supavisor.tenants
+2026-12-01T01:52:13.564450309Z 01:52:13.564 [info] == Migrated 20230714153019 in 0.0s
+2026-12-01T01:52:13.566036919Z 01:52:13.565 [info] == Running 20230718175315 Supavisor.Repo.Migrations.AddSniHost.change/0 forward
+2026-12-01T01:52:13.566043570Z 01:52:13.565 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.566407170Z 01:52:13.566 [info] == Migrated 20230718175315 in 0.0s
+2026-12-01T01:52:13.567968539Z 01:52:13.567 [info] == Running 20230801090256 Supavisor.Repo.Migrations.AddUserMaxClients.change/0 forward
+2026-12-01T01:52:13.567974080Z 01:52:13.567 [info] alter table _supavisor.users
+2026-12-01T01:52:13.568328009Z 01:52:13.568 [info] == Migrated 20230801090256 in 0.0s
+2026-12-01T01:52:13.569901428Z 01:52:13.569 [info] == Running 20230801090942 Supavisor.Repo.Migrations.AddTenantDefMaxClients.change/0 forward
+2026-12-01T01:52:13.569915820Z 01:52:13.569 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.570448444Z 01:52:13.570 [info] == Migrated 20230801090942 in 0.0s
+2026-12-01T01:52:13.571874822Z 01:52:13.571 [info] == Running 20230914102712 Supavisor.Repo.Migrations.AddClientIdleTimeout.change/0 forward
+2026-12-01T01:52:13.571912845Z 01:52:13.571 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.572414166Z 01:52:13.572 [info] == Migrated 20230914102712 in 0.0s
+2026-12-01T01:52:13.573920970Z 01:52:13.573 [info] == Running 20230919091334 Supavisor.Repo.Migrations.CreateClusters.change/0 forward
+2026-12-01T01:52:13.574016826Z 01:52:13.573 [info] create table _supavisor.clusters
+2026-12-01T01:52:13.574781439Z 01:52:13.574 [info] create index _supavisor.clusters_alias_index
+2026-12-01T01:52:13.575278152Z 01:52:13.575 [info] == Migrated 20230919091334 in 0.0s
+2026-12-01T01:52:13.576757864Z 01:52:13.576 [info] == Running 20230919100141 Supavisor.Repo.Migrations.CreateClusterTenants.change/0 forward
+2026-12-01T01:52:13.576905737Z 01:52:13.576 [info] create table _supavisor.cluster_tenants
+2026-12-01T01:52:13.577999135Z 01:52:13.577 [info] create check constraint type on table _supavisor.cluster_tenants
+2026-12-01T01:52:13.578382056Z 01:52:13.578 [info] create index _supavisor.cluster_tenants_tenant_external_id_index
+2026-12-01T01:52:13.578898061Z 01:52:13.578 [info] == Migrated 20230919100141 in 0.0s
+2026-12-01T01:52:13.580343759Z 01:52:13.580 [info] == Running 20231004133121 Supavisor.Repo.Migrations.AddDefaultPoolStrategy.change/0 forward
+2026-12-01T01:52:13.580386813Z 01:52:13.580 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.580890623Z 01:52:13.580 [info] create check constraint default_pool_strategy_values on table _supavisor.tenants
+2026-12-01T01:52:13.581358113Z 01:52:13.581 [info] == Migrated 20231004133121 in 0.0s
+2026-12-01T01:52:13.582804013Z 01:52:13.582 [info] == Running 20231214120555 Supavisor.Repo.Migrations.AddHeartbeatInterval.change/0 forward
+2026-12-01T01:52:13.582875549Z 01:52:13.582 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.583358629Z 01:52:13.583 [info] == Migrated 20231214120555 in 0.0s
+2026-12-01T01:52:13.584862892Z 01:52:13.584 [info] == Running 20231229010413 Supavisor.Repo.Migrations.AddTenantAllowList.change/0 forward
+2026-12-01T01:52:13.584905596Z 01:52:13.584 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.585421038Z 01:52:13.585 [info] == Migrated 20231229010413 in 0.0s
+2026-12-01T01:52:13.586818504Z 01:52:13.586 [info] == Running 20240822132419 Supavisor.Repo.Migrations.AddAwsZone.change/0 forward
+2026-12-01T01:52:13.586868968Z 01:52:13.586 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.587354968Z 01:52:13.587 [info] == Migrated 20240822132419 in 0.0s
+2026-12-01T01:52:13.588741971Z 01:52:13.588 [info] == Running 20250811122429 Supavisor.Repo.Migrations.AddJitConfig.change/0 forward
+2026-12-01T01:52:13.588832728Z 01:52:13.588 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.589370555Z 01:52:13.589 [info] == Migrated 20250811122429 in 0.0s
+2026-12-01T01:52:13.590777321Z 01:52:13.590 [info] == Running 20250812153752 Supavisor.Repo.Migrations.AddFeatureFlagsToTenants.change/0 forward
+2026-12-01T01:52:13.590809993Z 01:52:13.590 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.595003970Z 01:52:13.594 [info] == Migrated 20250812153752 in 0.0s
+2026-12-01T01:52:13.596036575Z 01:52:13.595 [info] == Running 20260307125522 Supavisor.Repo.Migrations.AddUsersTenantExternalIdIndex.change/0 forward
+2026-12-01T01:52:13.596127370Z 01:52:13.595 [info] create index if not exists _supavisor.users_tenant_external_id_index
+2026-12-01T01:52:13.598021358Z 01:52:13.597 [info] == Migrated 20260307125522 in 0.0s
+2026-12-01T01:52:13.599388269Z 01:52:13.599 [info] == Running 20260323000000 Supavisor.Repo.Migrations.AddTenantBanFields.change/0 forward
+2026-12-01T01:52:13.599451464Z 01:52:13.599 [info] alter table _supavisor.tenants
+2026-12-01T01:52:13.599937076Z 01:52:13.599 [info] == Migrated 20260323000000 in 0.0s
+2026-12-01T01:52:14.161555740Z 01:52:14.161 region=local [info] Elixir.Supavisor.SignalHandler is being initialized...
+2026-12-01T01:52:14.168767277Z 01:52:14.165 region=local [notice] SYN[nonode@nohost] Adding node to scope <tenants>
+2026-12-01T01:52:14.169991938Z 01:52:14.169 region=local [notice] SYN[nonode@nohost] Creating tables for scope <tenants>
+2026-12-01T01:52:14.173047609Z 01:52:14.172 region=local [notice] SYN[nonode@nohost|registry<tenants>] Discovering the cluster
+2026-12-01T01:52:14.174804379Z 01:52:14.174 region=local [notice] SYN[nonode@nohost|pg<tenants>] Discovering the cluster
+2026-12-01T01:52:14.175023573Z 01:52:14.174 region=local [notice] SYN[nonode@nohost] Adding node to scope <availability_zone>
+2026-12-01T01:52:14.175027203Z 01:52:14.174 region=local [notice] SYN[nonode@nohost] Creating tables for scope <availability_zone>
+2026-12-01T01:52:14.175029433Z 01:52:14.174 region=local [notice] SYN[nonode@nohost|registry<availability_zone>] Discovering the cluster
+2026-12-01T01:52:14.175082927Z 01:52:14.174 region=local [notice] SYN[nonode@nohost|pg<availability_zone>] Discovering the cluster
+2026-12-01T01:52:14.178916414Z 01:52:14.178 region=local [warning] metrics_disabled is false
+2026-12-01T01:52:14.300178386Z 01:52:14.299 region=local [info] [libcluster:postgres] Connected to Postgres database
+2026-12-01T01:52:14.306027538Z 01:52:14.305 region=local [info] Running SupavisorWeb.Endpoint with cowboy 2.13.0 at 0.0.0.0:4000 (http)
+2026-12-01T01:52:14.307243379Z 01:52:14.307 region=local [info] Access SupavisorWeb.Endpoint at http://localhost:4000
+2026-12-01T01:52:14.391623749Z 01:52:14.391 region=local [info] Starting MetricsCleaner
+2026-12-01T01:52:14.453189027Z 01:52:14.452 region=local [info] Deleting all dist cache for tenant gerenciador-eventos
+2026-12-01T01:52:14.453205599Z 01:52:14.452 region=local [info] Deleting all cache for tenant gerenciador-eventos
+2026-12-01T01:52:14.455663729Z 01:52:14.455 region=local [info] Delete cache dist on create gerenciador-eventos: [%{"nonode@nohost" => []}]
+2026-12-01T01:52:14.456038292Z [os_mon] memory supervisor port (memsup): Erlang has closed
+2026-12-01T01:52:14.456043972Z [os_mon] cpu supervisor port (cpu_sup): Erlang has closed
+2026-12-01T01:52:15.190376804Z 01:52:15.190 region=local [info] Elixir.Supavisor.SignalHandler is being initialized...
+2026-12-01T01:52:15.190877055Z 01:52:15.190 region=local [notice] SYN[supavisor@1d8005dd97f0] Adding node to scope <tenants>
+2026-12-01T01:52:15.190933930Z 01:52:15.190 region=local [notice] SYN[supavisor@1d8005dd97f0] Creating tables for scope <tenants>
+2026-12-01T01:52:15.191579691Z 01:52:15.190 region=local [notice] SYN[supavisor@1d8005dd97f0|registry<tenants>] Discovering the cluster
+2026-12-01T01:52:15.191585242Z 01:52:15.191 region=local [notice] SYN[supavisor@1d8005dd97f0|pg<tenants>] Discovering the cluster
+2026-12-01T01:52:15.191814583Z 01:52:15.191 region=local [notice] SYN[supavisor@1d8005dd97f0] Adding node to scope <availability_zone>
+2026-12-01T01:52:15.191895409Z 01:52:15.191 region=local [notice] SYN[supavisor@1d8005dd97f0] Creating tables for scope <availability_zone>
+2026-12-01T01:52:15.192348932Z 01:52:15.191 region=local [notice] SYN[supavisor@1d8005dd97f0|registry<availability_zone>] Discovering the cluster
+2026-12-01T01:52:15.192909728Z 01:52:15.191 region=local [notice] SYN[supavisor@1d8005dd97f0|pg<availability_zone>] Discovering the cluster
+2026-12-01T01:52:15.193017047Z 01:52:15.192 region=local [warning] metrics_disabled is false
+2026-12-01T01:52:15.202415597Z 01:52:15.202 region=local [info] Running SupavisorWeb.Endpoint with cowboy 2.13.0 at 0.0.0.0:4000 (http)
+2026-12-01T01:52:15.204342876Z 01:52:15.204 region=local [info] Access SupavisorWeb.Endpoint at http://localhost:4000
+2026-12-01T01:52:15.211532384Z 01:52:15.211 region=local [info] [libcluster:postgres] Connected to Postgres database
+2026-12-01T01:52:15.244364767Z 01:52:15.244 region=local [info] Starting MetricsCleaner
+2026-12-01T01:52:17.708120650Z 01:52:17.707 request_id=GOz-SEG5skNja5cAAAAK region=local [info] HEAD /api/health
+2026-12-01T01:52:17.709059638Z 01:52:17.708 request_id=GOz-SEG5skNja5cAAAAK region=local [info] Sent 204 in 964µs
+2026-12-01T01:52:22.079819819Z 01:52:22.079 region=local peer_ip=172.20.0.8 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:22.125702271Z 01:52:22.124 project=gerenciador-eventos user=admin region=local [info] SecretChecker not started, using a one-off auth_query connection
+2026-12-01T01:52:22.186413925Z 01:52:22.184 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.8 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:22.186450528Z 01:52:22.185 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.8 [info] Starting pool(s) for Supavisor.id(type: :single, tenant: "gerenciador-eventos", mode: :transaction, user: "admin", db: "meu_banco")
+2026-12-01T01:52:22.204195227Z 01:52:22.203 project=gerenciador-eventos user=admin region=local mode=transaction [info] DbHandler: Backend authenticated, backend_pid: 250
+2026-12-01T01:52:22.351506350Z 01:52:22.351 region=local peer_ip=172.20.0.8 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:22.374401356Z 01:52:22.373 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.8 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:22.409780511Z 01:52:22.409 region=local peer_ip=172.20.0.8 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:22.424729921Z 01:52:22.420 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.8 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:22.461851125Z 01:52:22.461 region=local peer_ip=172.20.0.8 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:22.469429207Z 01:52:22.468 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.8 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:22.506591245Z 01:52:22.506 region=local peer_ip=172.20.0.8 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:22.524883338Z 01:52:22.523 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.8 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:23.151895732Z 01:52:23.151 region=local peer_ip=172.20.0.10 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:23.199021740Z 01:52:23.198 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.10 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:23.329621831Z 01:52:23.329 region=local peer_ip=172.20.0.10 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:23.334188881Z 01:52:23.333 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.10 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:23.367161717Z 01:52:23.366 region=local peer_ip=172.20.0.10 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:23.375541364Z 01:52:23.374 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.10 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:23.408578274Z 01:52:23.408 region=local peer_ip=172.20.0.10 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:23.412405330Z 01:52:23.411 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.10 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:23.444977964Z 01:52:23.444 region=local peer_ip=172.20.0.10 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:23.448111565Z 01:52:23.447 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.10 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:23.455774143Z 01:52:23.455 project=gerenciador-eventos user=admin region=local mode=transaction [info] DbHandler: Backend authenticated, backend_pid: 252
+2026-12-01T01:52:26.872042422Z 01:52:26.871 region=local peer_ip=172.20.0.12 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:26.911235947Z 01:52:26.910 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.12 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:27.045788994Z 01:52:27.045 region=local peer_ip=172.20.0.12 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:27.052613203Z 01:52:27.052 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.12 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:27.101470994Z 01:52:27.100 region=local peer_ip=172.20.0.12 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:27.104695052Z 01:52:27.104 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.12 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:27.137877366Z 01:52:27.137 region=local peer_ip=172.20.0.12 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:27.140740119Z 01:52:27.140 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.12 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:27.172800864Z 01:52:27.172 region=local peer_ip=172.20.0.12 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:27.175366928Z 01:52:27.175 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.12 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:27.739986296Z 01:52:27.739 request_id=GOz-SpesXPjUDCAAAA0K region=local [info] HEAD /api/health
+2026-12-01T01:52:27.740670523Z 01:52:27.740 request_id=GOz-SpesXPjUDCAAAA0K region=local [info] Sent 204 in 732µs
+2026-12-01T01:52:29.835348601Z 01:52:29.834 project=gerenciador-eventos user=admin region=local mode=transaction [info] DbHandler: Backend authenticated, backend_pid: 254
+2026-12-01T01:52:32.685864634Z 01:52:32.685 region=local peer_ip=172.20.0.13 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:32.742811188Z 01:52:32.742 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.13 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:32.882084691Z 01:52:32.881 region=local peer_ip=172.20.0.13 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:32.886889499Z 01:52:32.886 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.13 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:32.920751146Z 01:52:32.920 region=local peer_ip=172.20.0.13 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:32.940862035Z 01:52:32.938 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.13 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:32.972175155Z 01:52:32.971 region=local peer_ip=172.20.0.13 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:32.988917873Z 01:52:32.988 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.13 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:33.026345146Z 01:52:33.025 region=local peer_ip=172.20.0.13 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:52:33.029265827Z 01:52:33.028 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.13 [info] ClientHandler: Connection authenticated
+2026-12-01T01:52:37.769991135Z 01:52:37.769 request_id=GOz-TO2hPsETFkIAAAAB region=local [info] HEAD /api/health
+2026-12-01T01:52:37.770640314Z 01:52:37.770 request_id=GOz-TO2hPsETFkIAAAAB region=local [info] Sent 204 in 740µs
+2026-12-01T01:52:47.801603931Z 01:52:47.801 request_id=GOz-T0OOw36l91wAAABB region=local [info] HEAD /api/health
+2026-12-01T01:52:47.802202370Z 01:52:47.801 request_id=GOz-T0OOw36l91wAAABB region=local [info] Sent 204 in 720µs
+2026-12-01T01:52:54.855620698Z 01:52:54.855 project=gerenciador-eventos user=admin region=local mode=transaction [info] DbHandler: Backend authenticated, backend_pid: 278
+2026-12-01T01:52:57.834335625Z 01:52:57.833 request_id=GOz-UZmOZCZoEY8AAACB region=local [info] HEAD /api/health
+2026-12-01T01:52:57.835147399Z 01:52:57.834 request_id=GOz-UZmOZCZoEY8AAACB region=local [info] Sent 204 in 919µs
+2026-12-01T01:53:07.867579370Z 01:53:07.867 request_id=GOz-U--hsE8t44AAAAAE region=local [info] HEAD /api/health
+2026-12-01T01:53:07.868321864Z 01:53:07.868 request_id=GOz-U--hsE8t44AAAAAE region=local [info] Sent 204 in 832µs
+2026-12-01T01:53:17.900864256Z 01:53:17.900 request_id=GOz-VkV9kcRkWi4AAADB region=local [info] HEAD /api/health
+2026-12-01T01:53:17.901684194Z 01:53:17.901 request_id=GOz-VkV9kcRkWi4AAADB region=local [info] Sent 204 in 932µs
+2026-12-01T01:53:27.930866814Z 01:53:27.930 request_id=GOz-WJtUKz_QjVUAAAPC region=local [info] HEAD /api/health
+2026-12-01T01:53:27.931622717Z 01:53:27.931 request_id=GOz-WJtUKz_QjVUAAAPC region=local [info] Sent 204 in 839µs
+2026-12-01T01:53:37.959666742Z 01:53:37.959 request_id=GOz-WvE2rTjfbLcAAAEB region=local [info] HEAD /api/health
+2026-12-01T01:53:37.960412132Z 01:53:37.960 request_id=GOz-WvE2rTjfbLcAAAEB region=local [info] Sent 204 in 805µs
+2026-12-01T01:53:47.990586025Z 01:53:47.990 request_id=GOz-XUcZS6zROTEAAAFB region=local [info] HEAD /api/health
+2026-12-01T01:53:47.991300511Z 01:53:47.991 request_id=GOz-XUcZS6zROTEAAAFB region=local [info] Sent 204 in 891µs
+2026-12-01T01:53:58.020927859Z 01:53:58.020 request_id=GOz-X5z1zOpaNWQAAAGB region=local [info] HEAD /api/health
+2026-12-01T01:53:58.021480841Z 01:53:58.021 request_id=GOz-X5z1zOpaNWQAAAGB region=local [info] Sent 204 in 666µs
+2026-12-01T01:54:08.048882610Z 01:54:08.048 request_id=GOz-YfLLcCalP38AAAHB region=local [info] HEAD /api/health
+2026-12-01T01:54:08.049909755Z 01:54:08.049 request_id=GOz-YfLLcCalP38AAAHB region=local [info] Sent 204 in 1ms
+2026-12-01T01:54:18.079411821Z 01:54:18.079 request_id=GOz-ZEhod1wEQ6MAAAIB region=local [info] HEAD /api/health
+2026-12-01T01:54:18.080072609Z 01:54:18.079 request_id=GOz-ZEhod1wEQ6MAAAIB region=local [info] Sent 204 in 790µs
+2026-12-01T01:54:28.109710818Z 01:54:28.109 request_id=GOz-Zp5EcD58GXcAAAQC region=local [info] HEAD /api/health
+2026-12-01T01:54:28.110701594Z 01:54:28.110 request_id=GOz-Zp5EcD58GXcAAAQC region=local [info] Sent 204 in 1ms
+2026-12-01T01:54:38.138395110Z 01:54:38.137 request_id=GOz-aPQgUFY7uTwAAAJB region=local [info] HEAD /api/health
+2026-12-01T01:54:38.139203154Z 01:54:38.138 request_id=GOz-aPQgUFY7uTwAAAJB region=local [info] Sent 204 in 923µs
+2026-12-01T01:54:46.129438816Z 01:54:46.128 region=local peer_ip=172.20.0.16 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:46.247501752Z 01:54:46.247 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.16 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:46.417871249Z 01:54:46.417 region=local peer_ip=172.20.0.16 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:46.430852619Z 01:54:46.430 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.16 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:46.464432397Z 01:54:46.464 region=local peer_ip=172.20.0.16 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:46.476345305Z 01:54:46.475 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.16 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:46.538222467Z 01:54:46.537 region=local peer_ip=172.20.0.16 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:46.547479963Z 01:54:46.546 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.16 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:46.580681640Z 01:54:46.580 region=local peer_ip=172.20.0.16 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:46.590594017Z 01:54:46.589 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.16 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:48.048118311Z 01:54:48.047 region=local peer_ip=172.20.0.18 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:48.137316783Z 01:54:48.136 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.18 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:48.183293481Z 01:54:48.182 request_id=GOz-a0ra9sGFZGYAAAMB region=local [info] HEAD /api/health
+2026-12-01T01:54:48.188097931Z 01:54:48.187 request_id=GOz-a0ra9sGFZGYAAAMB region=local [info] Sent 204 in 4ms
+2026-12-01T01:54:48.294074791Z 01:54:48.293 region=local peer_ip=172.20.0.18 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:48.298428518Z 01:54:48.298 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.18 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:48.331251922Z 01:54:48.330 region=local peer_ip=172.20.0.18 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:48.337976788Z 01:54:48.337 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.18 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:48.370772479Z 01:54:48.370 region=local peer_ip=172.20.0.18 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:48.373556347Z 01:54:48.373 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.18 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:48.405914552Z 01:54:48.405 region=local peer_ip=172.20.0.18 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:48.408948881Z 01:54:48.408 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.18 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:48.496639203Z 01:54:48.496 region=local peer_ip=172.20.0.17 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:48.536287691Z 01:54:48.535 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.17 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:48.664195284Z 01:54:48.663 region=local peer_ip=172.20.0.17 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:48.672055316Z 01:54:48.671 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.17 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:48.704715041Z 01:54:48.704 region=local peer_ip=172.20.0.17 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:48.707538313Z 01:54:48.707 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.17 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:48.740164791Z 01:54:48.739 region=local peer_ip=172.20.0.17 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:48.742594658Z 01:54:48.742 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.17 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:48.775006018Z 01:54:48.774 region=local peer_ip=172.20.0.17 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:48.777433850Z 01:54:48.777 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.17 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:56.625608847Z 01:54:56.625 region=local peer_ip=172.20.0.21 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:56.683730649Z 01:54:56.683 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.21 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:56.819242762Z 01:54:56.818 region=local peer_ip=172.20.0.21 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:56.824291679Z 01:54:56.823 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.21 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:56.856855289Z 01:54:56.856 region=local peer_ip=172.20.0.21 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:56.863870206Z 01:54:56.863 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.21 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:56.896837404Z 01:54:56.896 region=local peer_ip=172.20.0.21 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:56.900263300Z 01:54:56.899 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.21 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:56.933575947Z 01:54:56.933 region=local peer_ip=172.20.0.21 [warning] ClientHandler: User requested SSL connection but no downstream cert/key found
+2026-12-01T01:54:56.936684446Z 01:54:56.936 project=gerenciador-eventos user=admin region=local mode=transaction type=single app_name=Supavisor peer_ip=172.20.0.21 [info] ClientHandler: Connection authenticated
+2026-12-01T01:54:58.224664391Z 01:54:58.224 request_id=GOz-baFbud4lPnUAAAbB region=local [info] HEAD /api/health
+2026-12-01T01:54:58.225662012Z 01:54:58.225 request_id=GOz-baFbud4lPnUAAAbB region=local [info] Sent 204 in 1ms
+2026-12-01T01:55:08.253895311Z 01:55:08.253 request_id=GOz-b_dCR7iFyq8AAAcB region=local [info] HEAD /api/health
+2026-12-01T01:55:08.254590446Z 01:55:08.254 request_id=GOz-b_dCR7iFyq8AAAcB region=local [info] Sent 204 in 825µs
+2026-12-01T01:55:18.285694456Z 01:55:18.285 request_id=GOz-ckz7wTmr0fsAAAdB region=local [info] HEAD /api/health
+2026-12-01T01:55:18.286747177Z 01:55:18.286 request_id=GOz-ckz7wTmr0fsAAAdB region=local [info] Sent 204 in 971µs
+2026-12-01T01:55:28.317363038Z 01:55:28.316 request_id=GOz-dKLqgl4gJ0MAAAeB region=local [info] HEAD /api/health
+2026-12-01T01:55:28.318083221Z 01:55:28.317 request_id=GOz-dKLqgl4gJ0MAAAeB region=local [info] Sent 204 in 804µs
+2026-12-01T01:55:38.346363089Z 01:55:38.345 request_id=GOz-dvjLPd056j4AAAfB region=local [info] HEAD /api/health
+2026-12-01T01:55:38.347070410Z 01:55:38.346 request_id=GOz-dvjLPd056j4AAAfB region=local [info] Sent 204 in 798µs
+2026-12-01T01:55:48.376474812Z 01:55:48.376 request_id=GOz-eU6izctgyHUAAAgB region=local [info] HEAD /api/health
+2026-12-01T01:55:48.377104891Z 01:55:48.376 request_id=GOz-eU6izctgyHUAAAgB region=local [info] Sent 204 in 724µs
+2026-12-01T01:55:50.216709496Z 01:55:50.216 project=gerenciador-eventos user=admin region=local mode=transaction [info] DbHandler: Backend authenticated, backend_pid: 409
+2026-12-01T01:55:51.805281358Z 01:55:51.804 project=gerenciador-eventos user=admin region=local mode=transaction [info] DbHandler: Backend authenticated, backend_pid: 410
+2026-12-01T01:55:58.407262993Z 01:55:58.406 request_id=GOz-e6SFssTqEYQAAA_C region=local [info] HEAD /api/health
+2026-12-01T01:55:58.407910516Z 01:55:58.407 request_id=GOz-e6SFssTqEYQAAA_C region=local [info] Sent 204 in 737µs
+2026-12-01T01:56:08.437028474Z 01:56:08.436 request_id=GOz-ffp5BKgCiTcAAAjB region=local [info] HEAD /api/health
+2026-12-01T01:56:08.437652333Z 01:56:08.437 request_id=GOz-ffp5BKgCiTcAAAjB region=local [info] Sent 204 in 738µs
+2026-12-01T01:56:17.997294131Z 01:56:17.997 project=gerenciador-eventos user=admin region=local mode=transaction [info] DbHandler: Backend authenticated, backend_pid: 434
+2026-12-01T01:56:18.467645121Z 01:56:18.467 request_id=GOz-gFAbMeMG-dUAAAmB region=local [info] HEAD /api/health
+2026-12-01T01:56:18.468173197Z 01:56:18.467 request_id=GOz-gFAbMeMG-dUAAAmB region=local [info] Sent 204 in 743µs
+2026-12-01T01:56:28.498776211Z 01:56:28.498 request_id=GOz-gqYCi6sRgf0AAAnB region=local [info] HEAD /api/health
+2026-12-01T01:56:28.499331419Z 01:56:28.499 request_id=GOz-gqYCi6sRgf0AAAnB region=local [info] Sent 204 in 742µs
+2026-12-01T01:56:38.531914649Z 01:56:38.530 request_id=GOz-hPwg0EV4DVUAAAoB region=local [info] HEAD /api/health
+2026-12-01T01:56:38.532475099Z 01:56:38.532 request_id=GOz-hPwg0EV4DVUAAAoB region=local [info] Sent 204 in 1ms
+2026-12-01T01:56:48.563778240Z 01:56:48.563 request_id=GOz-h1IbjFOhgMIAABAC region=local [info] HEAD /api/health
+2026-12-01T01:56:48.564516725Z 01:56:48.564 request_id=GOz-h1IbjFOhgMIAABAC region=local [info] Sent 204 in 869µs
+2026-12-01T01:56:58.595652140Z 01:56:58.595 request_id=GOz-iagO_hdE-dYAAApB region=local [info] HEAD /api/health
+2026-12-01T01:56:58.596383694Z 01:56:58.596 request_id=GOz-iagO_hdE-dYAAApB region=local [info] Sent 204 in 806µs
