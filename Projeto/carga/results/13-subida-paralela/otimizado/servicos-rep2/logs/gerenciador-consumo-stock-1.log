@@ -1,0 +1,255 @@
+2026-12-01T02:46:16.320227763Z 
+2026-12-01T02:46:16.320278997Z   .   ____          _            __ _ _
+2026-12-01T02:46:16.320281768Z  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+2026-12-01T02:46:16.320283258Z ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+2026-12-01T02:46:16.320284868Z  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+2026-12-01T02:46:16.320286648Z   '  |____| .__|_| |_|_| |_\__, | / / / /
+2026-12-01T02:46:16.320288388Z  =========|_|==============|___/=/_/_/_/
+2026-12-01T02:46:16.320290158Z 
+2026-12-01T02:46:16.320291699Z  :: Spring Boot ::                (v3.5.7)
+2026-12-01T02:46:16.320293279Z 
+2026-12-01T02:46:16.412781901Z 2026-12-01T02:46:16.410Z  INFO 1 --- [stock] [           main] c.g.eventos.stock.StockApplication       : Starting StockApplication v0.0.1-SNAPSHOT using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /app)
+2026-12-01T02:46:16.413618398Z 2026-12-01T02:46:16.413Z  INFO 1 --- [stock] [           main] c.g.eventos.stock.StockApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T02:46:18.770594169Z 2026-12-01T02:46:18.770Z  INFO 1 --- [stock] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+2026-12-01T02:46:18.786136362Z 2026-12-01T02:46:18.785Z  INFO 1 --- [stock] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T02:46:18.786323080Z 2026-12-01T02:46:18.786Z  INFO 1 --- [stock] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-01T02:46:18.821603989Z 2026-12-01T02:46:18.821Z  INFO 1 --- [stock] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-01T02:46:18.822554591Z 2026-12-01T02:46:18.822Z  INFO 1 --- [stock] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2307 ms
+2026-12-01T02:46:20.943119953Z 2026-12-01T02:46:20.942Z  INFO 1 --- [stock] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+2026-12-01T02:46:20.984209833Z 2026-12-01T02:46:20.981Z  INFO 1 --- [stock] [           main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+2026-12-01T02:46:20.984235225Z 	allow.auto.create.topics = true
+2026-12-01T02:46:20.984254677Z 	auto.commit.interval.ms = 5000
+2026-12-01T02:46:20.984256507Z 	auto.include.jmx.reporter = true
+2026-12-01T02:46:20.984258917Z 	auto.offset.reset = latest
+2026-12-01T02:46:20.984260478Z 	bootstrap.servers = [redpanda:9092]
+2026-12-01T02:46:20.984262138Z 	check.crcs = true
+2026-12-01T02:46:20.984264488Z 	client.dns.lookup = use_all_dns_ips
+2026-12-01T02:46:20.984266068Z 	client.id = consumer-stock-catalog-1
+2026-12-01T02:46:20.984271018Z 	client.rack = 
+2026-12-01T02:46:20.984273389Z 	connections.max.idle.ms = 540000
+2026-12-01T02:46:20.984274969Z 	default.api.timeout.ms = 60000
+2026-12-01T02:46:20.984276589Z 	enable.auto.commit = false
+2026-12-01T02:46:20.984278189Z 	enable.metrics.push = true
+2026-12-01T02:46:20.984279649Z 	exclude.internal.topics = true
+2026-12-01T02:46:20.984281029Z 	fetch.max.bytes = 52428800
+2026-12-01T02:46:20.984282399Z 	fetch.max.wait.ms = 500
+2026-12-01T02:46:20.984283859Z 	fetch.min.bytes = 1
+2026-12-01T02:46:20.984285360Z 	group.id = stock-catalog
+2026-12-01T02:46:20.984287020Z 	group.instance.id = null
+2026-12-01T02:46:20.984288430Z 	group.protocol = classic
+2026-12-01T02:46:20.984289830Z 	group.remote.assignor = null
+2026-12-01T02:46:20.984291210Z 	heartbeat.interval.ms = 3000
+2026-12-01T02:46:20.984292640Z 	interceptor.classes = []
+2026-12-01T02:46:20.984294160Z 	internal.leave.group.on.close = true
+2026-12-01T02:46:20.984295620Z 	internal.throw.on.fetch.stable.offset.unsupported = false
+2026-12-01T02:46:20.984297971Z 	isolation.level = read_uncommitted
+2026-12-01T02:46:20.984337434Z 	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+2026-12-01T02:46:20.984340824Z 	max.partition.fetch.bytes = 1048576
+2026-12-01T02:46:20.984342444Z 	max.poll.interval.ms = 300000
+2026-12-01T02:46:20.984344035Z 	max.poll.records = 500
+2026-12-01T02:46:20.984345585Z 	metadata.max.age.ms = 300000
+2026-12-01T02:46:20.984373017Z 	metadata.recovery.strategy = none
+2026-12-01T02:46:20.984374997Z 	metric.reporters = []
+2026-12-01T02:46:20.984376477Z 	metrics.num.samples = 2
+2026-12-01T02:46:20.984378098Z 	metrics.recording.level = INFO
+2026-12-01T02:46:20.984379698Z 	metrics.sample.window.ms = 30000
+2026-12-01T02:46:20.984381438Z 	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+2026-12-01T02:46:20.984384078Z 	receive.buffer.bytes = 65536
+2026-12-01T02:46:20.984385608Z 	reconnect.backoff.max.ms = 1000
+2026-12-01T02:46:20.984387188Z 	reconnect.backoff.ms = 50
+2026-12-01T02:46:20.984388758Z 	request.timeout.ms = 30000
+2026-12-01T02:46:20.984390279Z 	retry.backoff.max.ms = 1000
+2026-12-01T02:46:20.984391979Z 	retry.backoff.ms = 100
+2026-12-01T02:46:20.984393659Z 	sasl.client.callback.handler.class = null
+2026-12-01T02:46:20.984395199Z 	sasl.jaas.config = null
+2026-12-01T02:46:20.984396859Z 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+2026-12-01T02:46:20.984398619Z 	sasl.kerberos.min.time.before.relogin = 60000
+2026-12-01T02:46:20.984400159Z 	sasl.kerberos.service.name = null
+2026-12-01T02:46:20.984411460Z 	sasl.kerberos.ticket.renew.jitter = 0.05
+2026-12-01T02:46:20.984412900Z 	sasl.kerberos.ticket.renew.window.factor = 0.8
+2026-12-01T02:46:20.984414271Z 	sasl.login.callback.handler.class = null
+2026-12-01T02:46:20.984415751Z 	sasl.login.class = null
+2026-12-01T02:46:20.984417311Z 	sasl.login.connect.timeout.ms = null
+2026-12-01T02:46:20.984418781Z 	sasl.login.read.timeout.ms = null
+2026-12-01T02:46:20.984422201Z 	sasl.login.refresh.buffer.seconds = 300
+2026-12-01T02:46:20.984423671Z 	sasl.login.refresh.min.period.seconds = 60
+2026-12-01T02:46:20.984425212Z 	sasl.login.refresh.window.factor = 0.8
+2026-12-01T02:46:20.984427372Z 	sasl.login.refresh.window.jitter = 0.05
+2026-12-01T02:46:20.984428882Z 	sasl.login.retry.backoff.max.ms = 10000
+2026-12-01T02:46:20.984430432Z 	sasl.login.retry.backoff.ms = 100
+2026-12-01T02:46:20.984431952Z 	sasl.mechanism = GSSAPI
+2026-12-01T02:46:20.984433562Z 	sasl.oauthbearer.clock.skew.seconds = 30
+2026-12-01T02:46:20.984435082Z 	sasl.oauthbearer.expected.audience = null
+2026-12-01T02:46:20.984436573Z 	sasl.oauthbearer.expected.issuer = null
+2026-12-01T02:46:20.984438013Z 	sasl.oauthbearer.header.urlencode = false
+2026-12-01T02:46:20.984439443Z 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+2026-12-01T02:46:20.984441063Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+2026-12-01T02:46:20.984442643Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+2026-12-01T02:46:20.984444183Z 	sasl.oauthbearer.jwks.endpoint.url = null
+2026-12-01T02:46:20.984445753Z 	sasl.oauthbearer.scope.claim.name = scope
+2026-12-01T02:46:20.984447353Z 	sasl.oauthbearer.sub.claim.name = sub
+2026-12-01T02:46:20.984448794Z 	sasl.oauthbearer.token.endpoint.url = null
+2026-12-01T02:46:20.984450264Z 	security.protocol = PLAINTEXT
+2026-12-01T02:46:20.984451774Z 	security.providers = null
+2026-12-01T02:46:20.984453354Z 	send.buffer.bytes = 131072
+2026-12-01T02:46:20.984455104Z 	session.timeout.ms = 45000
+2026-12-01T02:46:20.984456894Z 	socket.connection.setup.timeout.max.ms = 30000
+2026-12-01T02:46:20.984458404Z 	socket.connection.setup.timeout.ms = 10000
+2026-12-01T02:46:20.984460055Z 	ssl.cipher.suites = null
+2026-12-01T02:46:20.984461665Z 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+2026-12-01T02:46:20.984463135Z 	ssl.endpoint.identification.algorithm = https
+2026-12-01T02:46:20.984464575Z 	ssl.engine.factory.class = null
+2026-12-01T02:46:20.984466145Z 	ssl.key.password = null
+2026-12-01T02:46:20.984467745Z 	ssl.keymanager.algorithm = SunX509
+2026-12-01T02:46:20.984469325Z 	ssl.keystore.certificate.chain = null
+2026-12-01T02:46:20.984470845Z 	ssl.keystore.key = null
+2026-12-01T02:46:20.984472456Z 	ssl.keystore.location = null
+2026-12-01T02:46:20.984474136Z 	ssl.keystore.password = null
+2026-12-01T02:46:20.984475716Z 	ssl.keystore.type = JKS
+2026-12-01T02:46:20.984486027Z 	ssl.protocol = TLSv1.3
+2026-12-01T02:46:20.984487707Z 	ssl.provider = null
+2026-12-01T02:46:20.984489597Z 	ssl.secure.random.implementation = null
+2026-12-01T02:46:20.984491337Z 	ssl.trustmanager.algorithm = PKIX
+2026-12-01T02:46:20.984492957Z 	ssl.truststore.certificates = null
+2026-12-01T02:46:20.984500728Z 	ssl.truststore.location = null
+2026-12-01T02:46:20.984503988Z 	ssl.truststore.password = null
+2026-12-01T02:46:20.984506138Z 	ssl.truststore.type = JKS
+2026-12-01T02:46:20.984508209Z 	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+2026-12-01T02:46:20.984510679Z 
+2026-12-01T02:46:21.028660981Z 2026-12-01T02:46:21.028Z  INFO 1 --- [stock] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-01T02:46:21.299487260Z 2026-12-01T02:46:21.297Z  INFO 1 --- [stock] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-12-01T02:46:21.299680766Z 2026-12-01T02:46:21.299Z  INFO 1 --- [stock] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-12-01T02:46:21.301006434Z 2026-12-01T02:46:21.299Z  INFO 1 --- [stock] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796093181292
+2026-12-01T02:46:21.342597954Z 2026-12-01T02:46:21.340Z  INFO 1 --- [stock] [           main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-stock-catalog-1, groupId=stock-catalog] Subscribed to topic(s): catalog.event
+2026-12-01T02:46:21.373943883Z 2026-12-01T02:46:21.370Z  INFO 1 --- [stock] [           main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+2026-12-01T02:46:21.373976176Z 	allow.auto.create.topics = true
+2026-12-01T02:46:21.373978816Z 	auto.commit.interval.ms = 5000
+2026-12-01T02:46:21.373980556Z 	auto.include.jmx.reporter = true
+2026-12-01T02:46:21.373982876Z 	auto.offset.reset = earliest
+2026-12-01T02:46:21.373986717Z 	bootstrap.servers = [redpanda:9092]
+2026-12-01T02:46:21.373988527Z 	check.crcs = true
+2026-12-01T02:46:21.373991037Z 	client.dns.lookup = use_all_dns_ips
+2026-12-01T02:46:21.373992537Z 	client.id = consumer-stock-2
+2026-12-01T02:46:21.373994267Z 	client.rack = 
+2026-12-01T02:46:21.373996918Z 	connections.max.idle.ms = 540000
+2026-12-01T02:46:21.373998888Z 	default.api.timeout.ms = 60000
+2026-12-01T02:46:21.374000958Z 	enable.auto.commit = false
+2026-12-01T02:46:21.374002458Z 	enable.metrics.push = true
+2026-12-01T02:46:21.374004068Z 	exclude.internal.topics = true
+2026-12-01T02:46:21.374005648Z 	fetch.max.bytes = 52428800
+2026-12-01T02:46:21.374007148Z 	fetch.max.wait.ms = 500
+2026-12-01T02:46:21.374009029Z 	fetch.min.bytes = 1
+2026-12-01T02:46:21.374010819Z 	group.id = stock
+2026-12-01T02:46:21.374012519Z 	group.instance.id = null
+2026-12-01T02:46:21.374014139Z 	group.protocol = classic
+2026-12-01T02:46:21.374015739Z 	group.remote.assignor = null
+2026-12-01T02:46:21.374017199Z 	heartbeat.interval.ms = 3000
+2026-12-01T02:46:21.374018729Z 	interceptor.classes = []
+2026-12-01T02:46:21.374020390Z 	internal.leave.group.on.close = true
+2026-12-01T02:46:21.374022230Z 	internal.throw.on.fetch.stable.offset.unsupported = false
+2026-12-01T02:46:21.374026540Z 	isolation.level = read_uncommitted
+2026-12-01T02:46:21.374028240Z 	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+2026-12-01T02:46:21.374032301Z 	max.partition.fetch.bytes = 1048576
+2026-12-01T02:46:21.374033951Z 	max.poll.interval.ms = 300000
+2026-12-01T02:46:21.374035641Z 	max.poll.records = 500
+2026-12-01T02:46:21.374037131Z 	metadata.max.age.ms = 300000
+2026-12-01T02:46:21.374038811Z 	metadata.recovery.strategy = none
+2026-12-01T02:46:21.374040741Z 	metric.reporters = []
+2026-12-01T02:46:21.374042361Z 	metrics.num.samples = 2
+2026-12-01T02:46:21.374043932Z 	metrics.recording.level = INFO
+2026-12-01T02:46:21.374045492Z 	metrics.sample.window.ms = 30000
+2026-12-01T02:46:21.374047112Z 	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+2026-12-01T02:46:21.374050122Z 	receive.buffer.bytes = 65536
+2026-12-01T02:46:21.374051592Z 	reconnect.backoff.max.ms = 1000
+2026-12-01T02:46:21.374053202Z 	reconnect.backoff.ms = 50
+2026-12-01T02:46:21.374054822Z 	request.timeout.ms = 30000
+2026-12-01T02:46:21.374056363Z 	retry.backoff.max.ms = 1000
+2026-12-01T02:46:21.374057953Z 	retry.backoff.ms = 100
+2026-12-01T02:46:21.374059523Z 	sasl.client.callback.handler.class = null
+2026-12-01T02:46:21.374061303Z 	sasl.jaas.config = null
+2026-12-01T02:46:21.374097396Z 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+2026-12-01T02:46:21.374100606Z 	sasl.kerberos.min.time.before.relogin = 60000
+2026-12-01T02:46:21.374102357Z 	sasl.kerberos.service.name = null
+2026-12-01T02:46:21.374104087Z 	sasl.kerberos.ticket.renew.jitter = 0.05
+2026-12-01T02:46:21.374105707Z 	sasl.kerberos.ticket.renew.window.factor = 0.8
+2026-12-01T02:46:21.374107337Z 	sasl.login.callback.handler.class = null
+2026-12-01T02:46:21.374108927Z 	sasl.login.class = null
+2026-12-01T02:46:21.374110547Z 	sasl.login.connect.timeout.ms = null
+2026-12-01T02:46:21.374112167Z 	sasl.login.read.timeout.ms = null
+2026-12-01T02:46:21.374115848Z 	sasl.login.refresh.buffer.seconds = 300
+2026-12-01T02:46:21.374117428Z 	sasl.login.refresh.min.period.seconds = 60
+2026-12-01T02:46:21.374119088Z 	sasl.login.refresh.window.factor = 0.8
+2026-12-01T02:46:21.374120728Z 	sasl.login.refresh.window.jitter = 0.05
+2026-12-01T02:46:21.374122158Z 	sasl.login.retry.backoff.max.ms = 10000
+2026-12-01T02:46:21.374123758Z 	sasl.login.retry.backoff.ms = 100
+2026-12-01T02:46:21.374125298Z 	sasl.mechanism = GSSAPI
+2026-12-01T02:46:21.374126899Z 	sasl.oauthbearer.clock.skew.seconds = 30
+2026-12-01T02:46:21.374128579Z 	sasl.oauthbearer.expected.audience = null
+2026-12-01T02:46:21.374130199Z 	sasl.oauthbearer.expected.issuer = null
+2026-12-01T02:46:21.374131759Z 	sasl.oauthbearer.header.urlencode = false
+2026-12-01T02:46:21.374133239Z 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+2026-12-01T02:46:21.374135149Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+2026-12-01T02:46:21.374136639Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+2026-12-01T02:46:21.374138340Z 	sasl.oauthbearer.jwks.endpoint.url = null
+2026-12-01T02:46:21.374139950Z 	sasl.oauthbearer.scope.claim.name = scope
+2026-12-01T02:46:21.374141550Z 	sasl.oauthbearer.sub.claim.name = sub
+2026-12-01T02:46:21.374143100Z 	sasl.oauthbearer.token.endpoint.url = null
+2026-12-01T02:46:21.374144790Z 	security.protocol = PLAINTEXT
+2026-12-01T02:46:21.374146370Z 	security.providers = null
+2026-12-01T02:46:21.374148190Z 	send.buffer.bytes = 131072
+2026-12-01T02:46:21.374149801Z 	session.timeout.ms = 45000
+2026-12-01T02:46:21.374151471Z 	socket.connection.setup.timeout.max.ms = 30000
+2026-12-01T02:46:21.374153201Z 	socket.connection.setup.timeout.ms = 10000
+2026-12-01T02:46:21.374154611Z 	ssl.cipher.suites = null
+2026-12-01T02:46:21.374156241Z 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+2026-12-01T02:46:21.374157791Z 	ssl.endpoint.identification.algorithm = https
+2026-12-01T02:46:21.374159401Z 	ssl.engine.factory.class = null
+2026-12-01T02:46:21.374160912Z 	ssl.key.password = null
+2026-12-01T02:46:21.374162532Z 	ssl.keymanager.algorithm = SunX509
+2026-12-01T02:46:21.374163952Z 	ssl.keystore.certificate.chain = null
+2026-12-01T02:46:21.374165562Z 	ssl.keystore.key = null
+2026-12-01T02:46:21.374167062Z 	ssl.keystore.location = null
+2026-12-01T02:46:21.374168642Z 	ssl.keystore.password = null
+2026-12-01T02:46:21.374170132Z 	ssl.keystore.type = JKS
+2026-12-01T02:46:21.374171592Z 	ssl.protocol = TLSv1.3
+2026-12-01T02:46:21.374173183Z 	ssl.provider = null
+2026-12-01T02:46:21.374174613Z 	ssl.secure.random.implementation = null
+2026-12-01T02:46:21.374176003Z 	ssl.trustmanager.algorithm = PKIX
+2026-12-01T02:46:21.374177503Z 	ssl.truststore.certificates = null
+2026-12-01T02:46:21.374179083Z 	ssl.truststore.location = null
+2026-12-01T02:46:21.374180443Z 	ssl.truststore.password = null
+2026-12-01T02:46:21.374182083Z 	ssl.truststore.type = JKS
+2026-12-01T02:46:21.374183783Z 	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+2026-12-01T02:46:21.374185494Z 
+2026-12-01T02:46:21.374187144Z 2026-12-01T02:46:21.371Z  INFO 1 --- [stock] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-01T02:46:21.409646613Z 2026-12-01T02:46:21.409Z  INFO 1 --- [stock] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-12-01T02:46:21.411311705Z 2026-12-01T02:46:21.409Z  INFO 1 --- [stock] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-12-01T02:46:21.411490241Z 2026-12-01T02:46:21.411Z  INFO 1 --- [stock] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796093181409
+2026-12-01T02:46:21.427785833Z 2026-12-01T02:46:21.425Z  INFO 1 --- [stock] [           main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-stock-2, groupId=stock] Subscribed to topic(s): reservation.wallet
+2026-12-01T02:46:21.473435973Z 2026-12-01T02:46:21.472Z  INFO 1 --- [stock] [           main] c.g.eventos.stock.StockApplication       : Started StockApplication in 5.971 seconds (process running for 6.643)
+2026-12-01T02:46:21.935924573Z 2026-12-01T02:46:21.935Z  INFO 1 --- [stock] [k-release-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-stock-2, groupId=stock] Cluster ID: redpanda.25211f78-bb04-4465-b00e-5b93786408c8
+2026-12-01T02:46:21.941422058Z 2026-12-01T02:46:21.941Z  INFO 1 --- [stock] [k-release-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-2, groupId=stock] Discovered group coordinator redpanda:9092 (id: 2147483647 rack: null)
+2026-12-01T02:46:21.944539814Z 2026-12-01T02:46:21.944Z  INFO 1 --- [stock] [k-release-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-2, groupId=stock] (Re-)joining group
+2026-12-01T02:46:21.967823093Z 2026-12-01T02:46:21.967Z  INFO 1 --- [stock] [k-release-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-2, groupId=stock] Request joining group due to: need to re-join with the given member-id: consumer-stock-2-35a178dd-51bf-42fd-9860-99487c1d1c99
+2026-12-01T02:46:21.968054382Z 2026-12-01T02:46:21.967Z  INFO 1 --- [stock] [k-release-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-2, groupId=stock] (Re-)joining group
+2026-12-01T02:46:21.973140957Z 2026-12-01T02:46:21.972Z  INFO 1 --- [stock] [k-release-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-2, groupId=stock] Successfully joined group with generation Generation{generationId=1, memberId='consumer-stock-2-35a178dd-51bf-42fd-9860-99487c1d1c99', protocol='range'}
+2026-12-01T02:46:21.983304584Z 2026-12-01T02:46:21.981Z  INFO 1 --- [stock] [k-release-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-2, groupId=stock] Finished assignment for group at generation 1: {consumer-stock-2-35a178dd-51bf-42fd-9860-99487c1d1c99=Assignment(partitions=[reservation.wallet-0])}
+2026-12-01T02:46:21.991000311Z 2026-12-01T02:46:21.990Z  INFO 1 --- [stock] [k-release-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-2, groupId=stock] Successfully synced group in generation Generation{generationId=1, memberId='consumer-stock-2-35a178dd-51bf-42fd-9860-99487c1d1c99', protocol='range'}
+2026-12-01T02:46:21.991617816Z 2026-12-01T02:46:21.991Z  INFO 1 --- [stock] [k-release-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-2, groupId=stock] Notifying assignor about the new Assignment(partitions=[reservation.wallet-0])
+2026-12-01T02:46:21.995751839Z 2026-12-01T02:46:21.995Z  INFO 1 --- [stock] [k-release-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-stock-2, groupId=stock] Adding newly assigned partitions: reservation.wallet-0
+2026-12-01T02:46:22.008403480Z 2026-12-01T02:46:22.004Z  INFO 1 --- [stock] [k-release-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition reservation.wallet-0 to the committed offset FetchPosition{offset=0, offsetEpoch=Optional[1], currentLeader=LeaderAndEpoch{leader=Optional[redpanda:9092 (id: 0 rack: null)], epoch=1}}
+2026-12-01T02:46:22.022062782Z 2026-12-01T02:46:22.021Z  INFO 1 --- [stock] [k-release-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : stock: partitions assigned: [reservation.wallet-0]
+2026-12-01T02:46:22.128184135Z 2026-12-01T02:46:22.126Z  INFO 1 --- [stock] [ciliation-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-stock-catalog-1, groupId=stock-catalog] Cluster ID: redpanda.25211f78-bb04-4465-b00e-5b93786408c8
+2026-12-01T02:46:22.133213824Z 2026-12-01T02:46:22.127Z  INFO 1 --- [stock] [ciliation-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-catalog-1, groupId=stock-catalog] Discovered group coordinator redpanda:9092 (id: 2147483647 rack: null)
+2026-12-01T02:46:22.135865261Z 2026-12-01T02:46:22.134Z  INFO 1 --- [stock] [ciliation-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-catalog-1, groupId=stock-catalog] (Re-)joining group
+2026-12-01T02:46:22.144902833Z 2026-12-01T02:46:22.144Z  INFO 1 --- [stock] [ciliation-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-catalog-1, groupId=stock-catalog] Request joining group due to: need to re-join with the given member-id: consumer-stock-catalog-1-b782ea2f-7680-48d3-8b72-10073fe8f581
+2026-12-01T02:46:22.145841103Z 2026-12-01T02:46:22.145Z  INFO 1 --- [stock] [ciliation-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-catalog-1, groupId=stock-catalog] (Re-)joining group
+2026-12-01T02:46:22.148289122Z 2026-12-01T02:46:22.147Z  INFO 1 --- [stock] [ciliation-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-catalog-1, groupId=stock-catalog] Successfully joined group with generation Generation{generationId=1, memberId='consumer-stock-catalog-1-b782ea2f-7680-48d3-8b72-10073fe8f581', protocol='range'}
+2026-12-01T02:46:22.149410388Z 2026-12-01T02:46:22.148Z  INFO 1 --- [stock] [ciliation-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-catalog-1, groupId=stock-catalog] Finished assignment for group at generation 1: {consumer-stock-catalog-1-b782ea2f-7680-48d3-8b72-10073fe8f581=Assignment(partitions=[catalog.event-0])}
+2026-12-01T02:46:22.152230509Z 2026-12-01T02:46:22.151Z  INFO 1 --- [stock] [ciliation-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-catalog-1, groupId=stock-catalog] Successfully synced group in generation Generation{generationId=1, memberId='consumer-stock-catalog-1-b782ea2f-7680-48d3-8b72-10073fe8f581', protocol='range'}
+2026-12-01T02:46:22.152870844Z 2026-12-01T02:46:22.152Z  INFO 1 --- [stock] [ciliation-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-catalog-1, groupId=stock-catalog] Notifying assignor about the new Assignment(partitions=[catalog.event-0])
+2026-12-01T02:46:22.154003061Z 2026-12-01T02:46:22.152Z  INFO 1 --- [stock] [ciliation-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-stock-catalog-1, groupId=stock-catalog] Adding newly assigned partitions: catalog.event-0
+2026-12-01T02:46:22.156051216Z 2026-12-01T02:46:22.155Z  INFO 1 --- [stock] [ciliation-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-catalog-1, groupId=stock-catalog] Found no committed offset for partition catalog.event-0
+2026-12-01T02:46:22.157998677Z 2026-12-01T02:46:22.157Z  INFO 1 --- [stock] [ciliation-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-stock-catalog-1, groupId=stock-catalog] Found no committed offset for partition catalog.event-0
+2026-12-01T02:46:22.179202684Z 2026-12-01T02:46:22.178Z  INFO 1 --- [stock] [ciliation-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-stock-catalog-1, groupId=stock-catalog] Resetting offset for partition catalog.event-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[redpanda:9092 (id: 0 rack: null)], epoch=1}}.
+2026-12-01T02:46:22.185286233Z 2026-12-01T02:46:22.183Z  INFO 1 --- [stock] [ciliation-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : stock-catalog: partitions assigned: [catalog.event-0]

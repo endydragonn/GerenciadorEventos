@@ -1,0 +1,23 @@
+data: 2026-11-30 22:50:09 -0300
+HEAD: 09ff61516853a2b712cc306f5c9c89e01bae5721 (branch subida-paralela); kit da etapa 13 ainda não commitado
+commit worktree monolito: 2980675cd3fb4c76be8f70da5d8a448f7a414ac2
+docker server: 29.8.2, compose 5.5.1
+imagens: as mesmas IDs do manifesto da etapa 12 (o script confere cada uma antes de subir e aborta se divergir)
+seriador: docker.redpanda.com/redpandadata/redpanda:v26.2.4 sha256:c98c2f04a751e6646012cc701bac5183252cee44c88ba1dfa412e4c7124f2e89
+
+## Script congelado depois do ensaio (rep 0 de cada fase, sem mudança), 2026-11-30 22:50:10
+7fb327b51048c68c8c403bcc8e84d3377e4087aff90304ba15dfe2e3a708a511 *consumo/medir-subida-paralela.sh
+7ef2efb36ef9f3dae7296e6b48faf232b243c05c0f4605f076cddce3a1f22c73 *consumo/rodar-subida-paralela.sh
+d2c5b9a7715f17c62a716186a6ee31f45e0b54fce678bc2833a0fa97f918a5e7 *consumo/docker-compose.paralelo.yml
+9c10eb85ad5cb50c6e31778b2230530d6bd59f70c5b74b12d21c48e073a08cff *consumo/docker-compose.consumo.yml
+3a61406a517ed8f2c9756b4a44596cb4e5813a278f74ae61093efd188682ad5a *consumo/docker-compose.consumo-mono.yml
+6e1a7961a813d49948e5fa3e8890430d9ac714e4ee69c7ebbaaa08f1365ac99a *consumo/analisar-paralelo.py
+(os dois docker-compose.consumo*.yml estão com CRLF no checkout; sem o CR dão 55d39a99…/f0f1923c…, os mesmos hashes da etapa 12)
+## Série: reps 1..5, S/M alternadas, iniciada em 2026-11-30 22:50:21
+## Série interrompida a pedido às 23:19:13: válidas = servicos rep1-2, monolito rep1-2; servicos rep3 em descartados/
+
+## Braço OTIMIZADO (2026-11-30 23:22:16): compose com start_interval 1s (rabbitmq 2s) e sem depends_on backend→identity/catalog/reservation, reservation→stock, admission→reservation; monólito com start_interval 1s pelo docker-compose.paralelo-mono.yml. Saída em otimizado/. Rep 0 = aquecimento e ensaio.
+9a37535b109d03b3227c55a21e5e634ef7b1c39e53d4e588355a266274ade023 *consumo/medir-subida-paralela.sh
+5fb984bd30ded32162fb153115d8f9ef76e301a75a14e8c0c7d9f733254d4ebe *consumo/docker-compose.paralelo-mono.yml
+d43292c2fe1f6ba9ce85efb45a8717fab1708b87a1d6eb98ec61a79bc1470df7 *docker-compose.yml
+e706efeb23b04136ec5901c806266d8e89bb98c93fd185b70e56ed3384c8e40b *supabase/docker-compose.pooler.yml

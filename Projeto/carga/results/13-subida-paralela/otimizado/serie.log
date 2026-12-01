@@ -1,0 +1,101 @@
+[23:22:22] fase=servicos rep=0 project=gerenciador-consumo saída=carga/results/13-subida-paralela/otimizado/servicos-rep0
+[23:22:25] bloco: up -d --wait db supabase-pooler redpanda redis rabbitmq mailpit identity catalog stock reservation admission notification backend frontend
+[23:23:05]   bloco: --wait em 23.413 s; todos os Java com Started em 29.427 s
+[23:23:13]   assentando 60s e medindo 30s (bloco)
+[23:24:50] mais1: up -d --wait --no-deps --no-recreate --scale identity=2 --scale catalog=2 --scale reservation=2 --scale admission=2 --scale notification=2 --scale backend=2 identity catalog reservation admission notification backend
+[23:25:32]   mais1: --wait em 11.853 s; todos os Java com Started em 30.484 s
+[23:25:35]   assentando 60s e medindo 30s (mais1)
+[23:27:27] fim: carga/results/13-subida-paralela/otimizado/servicos-rep0
+[23:28:03] fase=monolito rep=0 project=gerenciador-consumo-mono saída=carga/results/13-subida-paralela/otimizado/monolito-rep0
+[23:28:06] bloco: up -d --wait db supabase-pooler redpanda backend
+[23:28:29]   bloco: --wait em 7.722 s; todos os Java com Started em 11.935 s
+[23:28:31]   assentando 60s e medindo 30s (bloco)
+[23:30:08] mais1: up -d --wait --no-deps --no-recreate --scale backend=2 backend
+[23:30:25]   mais1: --wait em 1.186 s; todos os Java com Started em 6.363 s
+[23:30:26]   assentando 60s e medindo 30s (mais1)
+[23:32:05] fim: carga/results/13-subida-paralela/otimizado/monolito-rep0
+[23:32:42] fase=servicos rep=1 project=gerenciador-consumo saída=carga/results/13-subida-paralela/otimizado/servicos-rep1
+[23:32:44] passo vazio
+[23:32:44]   assentando 60s e medindo 30s (vazio)
+[23:34:20] bloco: up -d --wait db supabase-pooler redpanda redis rabbitmq mailpit identity catalog stock reservation admission notification backend frontend
+[23:34:59]   bloco: --wait em 21.814 s; todos os Java com Started em 27.664 s
+[23:35:06]   assentando 60s e medindo 30s (bloco)
+[23:36:43] mais1: up -d --wait --no-deps --no-recreate --scale identity=2 --scale catalog=2 --scale reservation=2 --scale admission=2 --scale notification=2 --scale backend=2 identity catalog reservation admission notification backend
+[23:37:15]   mais1: --wait em 11.857 s; todos os Java com Started em 20.665 s
+[23:37:18]   assentando 60s e medindo 30s (mais1)
+[23:39:10] fim: carga/results/13-subida-paralela/otimizado/servicos-rep1
+[23:39:46] fase=monolito rep=1 project=gerenciador-consumo-mono saída=carga/results/13-subida-paralela/otimizado/monolito-rep1
+[23:39:48] passo vazio
+[23:39:48]   assentando 60s e medindo 30s (vazio)
+[23:41:25] bloco: up -d --wait db supabase-pooler redpanda backend
+[23:41:50]   bloco: --wait em 7.807 s; todos os Java com Started em 14.427 s
+[23:41:52]   assentando 60s e medindo 30s (bloco)
+[23:43:29] mais1: up -d --wait --no-deps --no-recreate --scale backend=2 backend
+[23:43:46]   mais1: --wait em 1.174 s; todos os Java com Started em 6.357 s
+[23:43:46]   assentando 60s e medindo 30s (mais1)
+[23:45:25] fim: carga/results/13-subida-paralela/otimizado/monolito-rep1
+[23:46:03] fase=servicos rep=2 project=gerenciador-consumo saída=carga/results/13-subida-paralela/otimizado/servicos-rep2
+[23:46:06] bloco: up -d --wait db supabase-pooler redpanda redis rabbitmq mailpit identity catalog stock reservation admission notification backend frontend
+[23:46:43]   bloco: --wait em 20.429 s; todos os Java com Started em 26.244 s
+[23:46:51]   assentando 60s e medindo 30s (bloco)
+[23:48:28] mais1: up -d --wait --no-deps --no-recreate --scale identity=2 --scale catalog=2 --scale reservation=2 --scale admission=2 --scale notification=2 --scale backend=2 identity catalog reservation admission notification backend
+[23:49:00]   mais1: --wait em 12.344 s; todos os Java com Started em 21.226 s
+[23:49:03]   assentando 60s e medindo 30s (mais1)
+[23:50:55] fim: carga/results/13-subida-paralela/otimizado/servicos-rep2
+[23:51:31] fase=monolito rep=2 project=gerenciador-consumo-mono saída=carga/results/13-subida-paralela/otimizado/monolito-rep2
+[23:51:35] bloco: up -d --wait db supabase-pooler redpanda backend
+[23:52:00]   bloco: --wait em 7.852 s; todos os Java com Started em 14.554 s
+[23:52:02]   assentando 60s e medindo 30s (bloco)
+[23:53:39] mais1: up -d --wait --no-deps --no-recreate --scale backend=2 backend
+[23:53:56]   mais1: --wait em 1.174 s; todos os Java com Started em 6.350 s
+[23:53:56]   assentando 60s e medindo 30s (mais1)
+[23:55:35] fim: carga/results/13-subida-paralela/otimizado/monolito-rep2
+[23:56:13] fase=servicos rep=3 project=gerenciador-consumo saída=carga/results/13-subida-paralela/otimizado/servicos-rep3
+[23:56:16] bloco: up -d --wait db supabase-pooler redpanda redis rabbitmq mailpit identity catalog stock reservation admission notification backend frontend
+[23:56:54]   bloco: --wait em 21.503 s; todos os Java com Started em 27.307 s
+[23:57:02]   assentando 60s e medindo 30s (bloco)
+[23:58:39] mais1: up -d --wait --no-deps --no-recreate --scale identity=2 --scale catalog=2 --scale reservation=2 --scale admission=2 --scale notification=2 --scale backend=2 identity catalog reservation admission notification backend
+[23:59:10]   mais1: --wait em 11.386 s; todos os Java com Started em 20.268 s
+[23:59:13]   assentando 60s e medindo 30s (mais1)
+[00:01:05] fim: carga/results/13-subida-paralela/otimizado/servicos-rep3
+[00:01:41] fase=monolito rep=3 project=gerenciador-consumo-mono saída=carga/results/13-subida-paralela/otimizado/monolito-rep3
+[00:01:44] bloco: up -d --wait db supabase-pooler redpanda backend
+[00:02:09]   bloco: --wait em 7.730 s; todos os Java com Started em 14.395 s
+[00:02:12]   assentando 60s e medindo 30s (bloco)
+[00:03:49] mais1: up -d --wait --no-deps --no-recreate --scale backend=2 backend
+[00:04:06]   mais1: --wait em 1.177 s; todos os Java com Started em 6.381 s
+[00:04:06]   assentando 60s e medindo 30s (mais1)
+[00:05:45] fim: carga/results/13-subida-paralela/otimizado/monolito-rep3
+[00:06:23] fase=servicos rep=4 project=gerenciador-consumo saída=carga/results/13-subida-paralela/otimizado/servicos-rep4
+[00:06:26] bloco: up -d --wait db supabase-pooler redpanda redis rabbitmq mailpit identity catalog stock reservation admission notification backend frontend
+[00:07:04]   bloco: --wait em 21.212 s; todos os Java com Started em 27.050 s
+[00:07:11]   assentando 60s e medindo 30s (bloco)
+[00:08:49] mais1: up -d --wait --no-deps --no-recreate --scale identity=2 --scale catalog=2 --scale reservation=2 --scale admission=2 --scale notification=2 --scale backend=2 identity catalog reservation admission notification backend
+[00:09:19]   mais1: --wait em 10.856 s; todos os Java com Started em 19.732 s
+[00:09:22]   assentando 60s e medindo 30s (mais1)
+[00:11:14] fim: carga/results/13-subida-paralela/otimizado/servicos-rep4
+[00:11:51] fase=monolito rep=4 project=gerenciador-consumo-mono saída=carga/results/13-subida-paralela/otimizado/monolito-rep4
+[00:11:54] bloco: up -d --wait db supabase-pooler redpanda backend
+[00:12:16]   bloco: --wait em 7.852 s; todos os Java com Started em 12.016 s
+[00:12:19]   assentando 60s e medindo 30s (bloco)
+[00:13:55] mais1: up -d --wait --no-deps --no-recreate --scale backend=2 backend
+[00:14:13]   mais1: --wait em 1.175 s; todos os Java com Started em 6.360 s
+[00:14:13]   assentando 60s e medindo 30s (mais1)
+[00:15:52] fim: carga/results/13-subida-paralela/otimizado/monolito-rep4
+[00:16:30] fase=servicos rep=5 project=gerenciador-consumo saída=carga/results/13-subida-paralela/otimizado/servicos-rep5
+[00:16:33] bloco: up -d --wait db supabase-pooler redpanda redis rabbitmq mailpit identity catalog stock reservation admission notification backend frontend
+[00:17:10]   bloco: --wait em 20.325 s; todos os Java com Started em 26.137 s
+[00:17:17]   assentando 60s e medindo 30s (bloco)
+[00:18:55] mais1: up -d --wait --no-deps --no-recreate --scale identity=2 --scale catalog=2 --scale reservation=2 --scale admission=2 --scale notification=2 --scale backend=2 identity catalog reservation admission notification backend
+[00:19:26]   mais1: --wait em 12.403 s; todos os Java com Started em 21.268 s
+[00:19:30]   assentando 60s e medindo 30s (mais1)
+[00:21:22] fim: carga/results/13-subida-paralela/otimizado/servicos-rep5
+[00:21:58] fase=monolito rep=5 project=gerenciador-consumo-mono saída=carga/results/13-subida-paralela/otimizado/monolito-rep5
+[00:22:01] bloco: up -d --wait db supabase-pooler redpanda backend
+[00:22:26]   bloco: --wait em 7.754 s; todos os Java com Started em 14.419 s
+[00:22:29]   assentando 60s e medindo 30s (bloco)
+[00:24:06] mais1: up -d --wait --no-deps --no-recreate --scale backend=2 backend
+[00:24:23]   mais1: --wait em 1.167 s; todos os Java com Started em 6.347 s
+[00:24:23]   assentando 60s e medindo 30s (mais1)
+[00:26:02] fim: carga/results/13-subida-paralela/otimizado/monolito-rep5
+[00:26:35] série completa em carga/results/13-subida-paralela/otimizado

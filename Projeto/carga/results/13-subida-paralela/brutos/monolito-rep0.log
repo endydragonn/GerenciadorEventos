@@ -1,0 +1,8 @@
+[22:45:33] fase=monolito rep=0 project=gerenciador-consumo-mono saída=carga/results/13-subida-paralela/brutos/monolito-rep0
+[22:45:36] bloco: up -d --wait db supabase-pooler redpanda backend
+[22:46:06]   bloco: --wait em 12.865 s; todos os Java com Started em 19.594 s
+[22:46:09]   assentando 60s e medindo 30s (bloco)
+[22:47:45] mais1: up -d --wait --no-deps --no-recreate --scale backend=2 backend
+[22:48:02]   mais1: --wait em 1.182 s; todos os Java com Started em 6.356 s
+[22:48:03]   assentando 60s e medindo 30s (mais1)
+[22:49:42] fim: carga/results/13-subida-paralela/brutos/monolito-rep0

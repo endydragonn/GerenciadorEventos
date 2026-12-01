@@ -1,0 +1,13 @@
+rep,passo,rotulo,servico,container,novo,t_pronto_s,jvm_start_s,cpu_boot_s,cpu_ocioso_pct,mem_mb,anon_mb
+1,0,vazio,VM,VM,0,,,,,1861.4,0.0
+1,1,bloco,VM,VM,0,,,,,2281.7,0.0
+1,1,bloco,backend,c28c77018bd4,1,,,,1.72,467.8,461.6
+1,1,bloco,db,4dc5947de297,1,,,,1.15,157.5,22.4
+1,1,bloco,redpanda,7e1877643dfe,1,,,,0.67,106.5,102.0
+1,1,bloco,supabase-pooler,5b5114e193c3,1,,,,2.33,348.3,214.2
+1,2,mais1,VM,VM,0,,,,,2648.5,0.0
+1,2,mais1,backend,c28c77018bd4,0,,,,1.22,474.2,468.8
+1,2,mais1,backend,f69eaf43531c,1,,,,1.68,458.6,453.2
+1,2,mais1,db,4dc5947de297,0,,,,1.51,159.4,24.1
+1,2,mais1,redpanda,7e1877643dfe,0,,,,0.83,106.3,102.0
+1,2,mais1,supabase-pooler,5b5114e193c3,0,,,,2.62,350.3,216.3

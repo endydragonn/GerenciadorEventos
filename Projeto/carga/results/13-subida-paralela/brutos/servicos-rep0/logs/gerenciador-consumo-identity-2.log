@@ -1,0 +1,105 @@
+2026-12-01T01:42:43.185294839Z 
+2026-12-01T01:42:43.185335833Z   .   ____          _            __ _ _
+2026-12-01T01:42:43.185338384Z  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+2026-12-01T01:42:43.185340244Z ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+2026-12-01T01:42:43.185342154Z  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+2026-12-01T01:42:43.185343964Z   '  |____| .__|_| |_|_| |_\__, | / / / /
+2026-12-01T01:42:43.185345704Z  =========|_|==============|___/=/_/_/_/
+2026-12-01T01:42:43.185347525Z 
+2026-12-01T01:42:43.185750668Z  :: Spring Boot ::                (v3.5.7)
+2026-12-01T01:42:43.185757869Z 
+2026-12-01T01:42:43.270385682Z 2026-12-01T01:42:43.268Z  INFO 1 --- [identity] [           main] c.g.e.identity.IdentityApplication       : Starting IdentityApplication v0.0.1-SNAPSHOT using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /app)
+2026-12-01T01:42:43.271558087Z 2026-12-01T01:42:43.271Z  INFO 1 --- [identity] [           main] c.g.e.identity.IdentityApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T01:42:45.315885821Z 2026-12-01T01:42:45.315Z  INFO 1 --- [identity] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2026-12-01T01:42:45.329908379Z 2026-12-01T01:42:45.329Z  INFO 1 --- [identity] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T01:42:45.330297675Z 2026-12-01T01:42:45.330Z  INFO 1 --- [identity] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-01T01:42:45.376702744Z 2026-12-01T01:42:45.374Z  INFO 1 --- [identity] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-01T01:42:45.376726646Z 2026-12-01T01:42:45.375Z  INFO 1 --- [identity] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2025 ms
+2026-12-01T01:42:45.915863666Z 2026-12-01T01:42:45.914Z  INFO 1 --- [identity] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-01T01:42:46.084689381Z 2026-12-01T01:42:46.080Z  INFO 1 --- [identity] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@76cdafa3
+2026-12-01T01:42:46.084716523Z 2026-12-01T01:42:46.082Z  INFO 1 --- [identity] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-01T01:42:47.226052012Z 2026-12-01T01:42:47.225Z  INFO 1 --- [identity] [           main] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+2026-12-01T01:42:47.226074944Z 	auto.include.jmx.reporter = true
+2026-12-01T01:42:47.226077495Z 	bootstrap.controllers = []
+2026-12-01T01:42:47.226080385Z 	bootstrap.servers = [redpanda:9092]
+2026-12-01T01:42:47.226082185Z 	client.dns.lookup = use_all_dns_ips
+2026-12-01T01:42:47.226086596Z 	client.id = identity-admin-0
+2026-12-01T01:42:47.226089186Z 	connections.max.idle.ms = 300000
+2026-12-01T01:42:47.226091056Z 	default.api.timeout.ms = 60000
+2026-12-01T01:42:47.226092866Z 	enable.metrics.push = true
+2026-12-01T01:42:47.226094537Z 	metadata.max.age.ms = 300000
+2026-12-01T01:42:47.226096147Z 	metadata.recovery.strategy = none
+2026-12-01T01:42:47.226097877Z 	metric.reporters = []
+2026-12-01T01:42:47.226100187Z 	metrics.num.samples = 2
+2026-12-01T01:42:47.226101887Z 	metrics.recording.level = INFO
+2026-12-01T01:42:47.226103458Z 	metrics.sample.window.ms = 30000
+2026-12-01T01:42:47.226105228Z 	receive.buffer.bytes = 65536
+2026-12-01T01:42:47.226106788Z 	reconnect.backoff.max.ms = 1000
+2026-12-01T01:42:47.226108818Z 	reconnect.backoff.ms = 50
+2026-12-01T01:42:47.226110488Z 	request.timeout.ms = 30000
+2026-12-01T01:42:47.226112378Z 	retries = 2147483647
+2026-12-01T01:42:47.226114159Z 	retry.backoff.max.ms = 1000
+2026-12-01T01:42:47.226115939Z 	retry.backoff.ms = 100
+2026-12-01T01:42:47.226117919Z 	sasl.client.callback.handler.class = null
+2026-12-01T01:42:47.226119649Z 	sasl.jaas.config = null
+2026-12-01T01:42:47.226121419Z 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+2026-12-01T01:42:47.226123320Z 	sasl.kerberos.min.time.before.relogin = 60000
+2026-12-01T01:42:47.226138681Z 	sasl.kerberos.service.name = null
+2026-12-01T01:42:47.226140471Z 	sasl.kerberos.ticket.renew.jitter = 0.05
+2026-12-01T01:42:47.226142052Z 	sasl.kerberos.ticket.renew.window.factor = 0.8
+2026-12-01T01:42:47.226143852Z 	sasl.login.callback.handler.class = null
+2026-12-01T01:42:47.226145432Z 	sasl.login.class = null
+2026-12-01T01:42:47.226146992Z 	sasl.login.connect.timeout.ms = null
+2026-12-01T01:42:47.226148652Z 	sasl.login.read.timeout.ms = null
+2026-12-01T01:42:47.226150263Z 	sasl.login.refresh.buffer.seconds = 300
+2026-12-01T01:42:47.226151893Z 	sasl.login.refresh.min.period.seconds = 60
+2026-12-01T01:42:47.226153633Z 	sasl.login.refresh.window.factor = 0.8
+2026-12-01T01:42:47.226155233Z 	sasl.login.refresh.window.jitter = 0.05
+2026-12-01T01:42:47.226156783Z 	sasl.login.retry.backoff.max.ms = 10000
+2026-12-01T01:42:47.226158503Z 	sasl.login.retry.backoff.ms = 100
+2026-12-01T01:42:47.226160104Z 	sasl.mechanism = GSSAPI
+2026-12-01T01:42:47.226161634Z 	sasl.oauthbearer.clock.skew.seconds = 30
+2026-12-01T01:42:47.226163364Z 	sasl.oauthbearer.expected.audience = null
+2026-12-01T01:42:47.226164934Z 	sasl.oauthbearer.expected.issuer = null
+2026-12-01T01:42:47.226168624Z 	sasl.oauthbearer.header.urlencode = false
+2026-12-01T01:42:47.226170495Z 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+2026-12-01T01:42:47.226172755Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+2026-12-01T01:42:47.226174405Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+2026-12-01T01:42:47.226176105Z 	sasl.oauthbearer.jwks.endpoint.url = null
+2026-12-01T01:42:47.226177805Z 	sasl.oauthbearer.scope.claim.name = scope
+2026-12-01T01:42:47.226179476Z 	sasl.oauthbearer.sub.claim.name = sub
+2026-12-01T01:42:47.226181076Z 	sasl.oauthbearer.token.endpoint.url = null
+2026-12-01T01:42:47.226182756Z 	security.protocol = PLAINTEXT
+2026-12-01T01:42:47.226184406Z 	security.providers = null
+2026-12-01T01:42:47.226187456Z 	send.buffer.bytes = 131072
+2026-12-01T01:42:47.226189257Z 	socket.connection.setup.timeout.max.ms = 30000
+2026-12-01T01:42:47.226190997Z 	socket.connection.setup.timeout.ms = 10000
+2026-12-01T01:42:47.226192877Z 	ssl.cipher.suites = null
+2026-12-01T01:42:47.226195477Z 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+2026-12-01T01:42:47.226197618Z 	ssl.endpoint.identification.algorithm = https
+2026-12-01T01:42:47.226200728Z 	ssl.engine.factory.class = null
+2026-12-01T01:42:47.226204338Z 	ssl.key.password = null
+2026-12-01T01:42:47.226206639Z 	ssl.keymanager.algorithm = SunX509
+2026-12-01T01:42:47.226208639Z 	ssl.keystore.certificate.chain = null
+2026-12-01T01:42:47.226210809Z 	ssl.keystore.key = null
+2026-12-01T01:42:47.226212769Z 	ssl.keystore.location = null
+2026-12-01T01:42:47.226214789Z 	ssl.keystore.password = null
+2026-12-01T01:42:47.226216590Z 	ssl.keystore.type = JKS
+2026-12-01T01:42:47.226219920Z 	ssl.protocol = TLSv1.3
+2026-12-01T01:42:47.226221660Z 	ssl.provider = null
+2026-12-01T01:42:47.226223270Z 	ssl.secure.random.implementation = null
+2026-12-01T01:42:47.226224860Z 	ssl.trustmanager.algorithm = PKIX
+2026-12-01T01:42:47.226226641Z 	ssl.truststore.certificates = null
+2026-12-01T01:42:47.226228211Z 	ssl.truststore.location = null
+2026-12-01T01:42:47.226229871Z 	ssl.truststore.password = null
+2026-12-01T01:42:47.226231621Z 	ssl.truststore.type = JKS
+2026-12-01T01:42:47.226233211Z 
+2026-12-01T01:42:47.336015661Z 2026-12-01T01:42:47.335Z  INFO 1 --- [identity] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-12-01T01:42:47.336038293Z 2026-12-01T01:42:47.335Z  INFO 1 --- [identity] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-12-01T01:42:47.336040493Z 2026-12-01T01:42:47.335Z  INFO 1 --- [identity] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796089367335
+2026-12-01T01:42:47.523753681Z 2026-12-01T01:42:47.523Z  INFO 1 --- [identity] [dentity-admin-0] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for identity-admin-0 unregistered
+2026-12-01T01:42:47.528190594Z 2026-12-01T01:42:47.527Z  INFO 1 --- [identity] [dentity-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-01T01:42:47.528359677Z 2026-12-01T01:42:47.528Z  INFO 1 --- [identity] [dentity-admin-0] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-01T01:42:47.528932463Z 2026-12-01T01:42:47.528Z  INFO 1 --- [identity] [dentity-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-01T01:42:47.540343372Z 2026-12-01T01:42:47.539Z  INFO 1 --- [identity] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2026-12-01T01:42:47.553698178Z 2026-12-01T01:42:47.553Z  INFO 1 --- [identity] [           main] c.g.e.identity.IdentityApplication       : Started IdentityApplication in 4.914 seconds (process running for 5.54)

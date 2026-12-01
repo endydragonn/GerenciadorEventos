@@ -1,0 +1,235 @@
+2026-12-01T03:16:43.489163466Z 
+2026-12-01T03:16:43.489230951Z   .   ____          _            __ _ _
+2026-12-01T03:16:43.489235992Z  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+2026-12-01T03:16:43.489237892Z ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+2026-12-01T03:16:43.489239722Z  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+2026-12-01T03:16:43.489241442Z   '  |____| .__|_| |_|_| |_\__, | / / / /
+2026-12-01T03:16:43.489243312Z  =========|_|==============|___/=/_/_/_/
+2026-12-01T03:16:43.489245012Z 
+2026-12-01T03:16:43.489432487Z  :: Spring Boot ::                (v3.5.7)
+2026-12-01T03:16:43.489439207Z 
+2026-12-01T03:16:43.594985790Z 2026-12-01T03:16:43.592Z  INFO 1 --- [reservation] [           main] c.g.e.r.ReservationApplication           : Starting ReservationApplication v0.0.1-SNAPSHOT using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /app)
+2026-12-01T03:16:43.596426373Z 2026-12-01T03:16:43.596Z  INFO 1 --- [reservation] [           main] c.g.e.r.ReservationApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T03:16:46.446964172Z 2026-12-01T03:16:46.446Z  INFO 1 --- [reservation] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-12-01T03:16:46.466096606Z 2026-12-01T03:16:46.465Z  INFO 1 --- [reservation] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T03:16:46.467168420Z 2026-12-01T03:16:46.466Z  INFO 1 --- [reservation] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-01T03:16:46.513039327Z 2026-12-01T03:16:46.512Z  INFO 1 --- [reservation] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-01T03:16:46.514134683Z 2026-12-01T03:16:46.513Z  INFO 1 --- [reservation] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2798 ms
+2026-12-01T03:16:49.262770732Z 2026-12-01T03:16:49.262Z  INFO 1 --- [reservation] [           main] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+2026-12-01T03:16:49.262791684Z 	auto.include.jmx.reporter = true
+2026-12-01T03:16:49.262793744Z 	bootstrap.controllers = []
+2026-12-01T03:16:49.262795564Z 	bootstrap.servers = [redpanda:9092]
+2026-12-01T03:16:49.262797215Z 	client.dns.lookup = use_all_dns_ips
+2026-12-01T03:16:49.262798705Z 	client.id = reservation-admin-0
+2026-12-01T03:16:49.262800505Z 	connections.max.idle.ms = 300000
+2026-12-01T03:16:49.262802245Z 	default.api.timeout.ms = 60000
+2026-12-01T03:16:49.262804065Z 	enable.metrics.push = true
+2026-12-01T03:16:49.262805855Z 	metadata.max.age.ms = 300000
+2026-12-01T03:16:49.262807535Z 	metadata.recovery.strategy = none
+2026-12-01T03:16:49.262809036Z 	metric.reporters = []
+2026-12-01T03:16:49.262811346Z 	metrics.num.samples = 2
+2026-12-01T03:16:49.262813116Z 	metrics.recording.level = INFO
+2026-12-01T03:16:49.262814726Z 	metrics.sample.window.ms = 30000
+2026-12-01T03:16:49.262816656Z 	receive.buffer.bytes = 65536
+2026-12-01T03:16:49.262820156Z 	reconnect.backoff.max.ms = 1000
+2026-12-01T03:16:49.262821777Z 	reconnect.backoff.ms = 50
+2026-12-01T03:16:49.262823467Z 	request.timeout.ms = 30000
+2026-12-01T03:16:49.262825187Z 	retries = 2147483647
+2026-12-01T03:16:49.262826777Z 	retry.backoff.max.ms = 1000
+2026-12-01T03:16:49.262828347Z 	retry.backoff.ms = 100
+2026-12-01T03:16:49.262830227Z 	sasl.client.callback.handler.class = null
+2026-12-01T03:16:49.262831777Z 	sasl.jaas.config = null
+2026-12-01T03:16:49.262833297Z 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+2026-12-01T03:16:49.262834958Z 	sasl.kerberos.min.time.before.relogin = 60000
+2026-12-01T03:16:49.262836758Z 	sasl.kerberos.service.name = null
+2026-12-01T03:16:49.262838368Z 	sasl.kerberos.ticket.renew.jitter = 0.05
+2026-12-01T03:16:49.262840018Z 	sasl.kerberos.ticket.renew.window.factor = 0.8
+2026-12-01T03:16:49.262841488Z 	sasl.login.callback.handler.class = null
+2026-12-01T03:16:49.262843208Z 	sasl.login.class = null
+2026-12-01T03:16:49.262844828Z 	sasl.login.connect.timeout.ms = null
+2026-12-01T03:16:49.262846459Z 	sasl.login.read.timeout.ms = null
+2026-12-01T03:16:49.262848049Z 	sasl.login.refresh.buffer.seconds = 300
+2026-12-01T03:16:49.262860910Z 	sasl.login.refresh.min.period.seconds = 60
+2026-12-01T03:16:49.262862740Z 	sasl.login.refresh.window.factor = 0.8
+2026-12-01T03:16:49.262864600Z 	sasl.login.refresh.window.jitter = 0.05
+2026-12-01T03:16:49.262866240Z 	sasl.login.retry.backoff.max.ms = 10000
+2026-12-01T03:16:49.262868010Z 	sasl.login.retry.backoff.ms = 100
+2026-12-01T03:16:49.262869770Z 	sasl.mechanism = GSSAPI
+2026-12-01T03:16:49.262871511Z 	sasl.oauthbearer.clock.skew.seconds = 30
+2026-12-01T03:16:49.262873231Z 	sasl.oauthbearer.expected.audience = null
+2026-12-01T03:16:49.262874741Z 	sasl.oauthbearer.expected.issuer = null
+2026-12-01T03:16:49.262876311Z 	sasl.oauthbearer.header.urlencode = false
+2026-12-01T03:16:49.262877961Z 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+2026-12-01T03:16:49.262880401Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+2026-12-01T03:16:49.262882021Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+2026-12-01T03:16:49.262883782Z 	sasl.oauthbearer.jwks.endpoint.url = null
+2026-12-01T03:16:49.262885452Z 	sasl.oauthbearer.scope.claim.name = scope
+2026-12-01T03:16:49.262886962Z 	sasl.oauthbearer.sub.claim.name = sub
+2026-12-01T03:16:49.262888582Z 	sasl.oauthbearer.token.endpoint.url = null
+2026-12-01T03:16:49.262890252Z 	security.protocol = PLAINTEXT
+2026-12-01T03:16:49.262891912Z 	security.providers = null
+2026-12-01T03:16:49.262895052Z 	send.buffer.bytes = 131072
+2026-12-01T03:16:49.262897023Z 	socket.connection.setup.timeout.max.ms = 30000
+2026-12-01T03:16:49.262898993Z 	socket.connection.setup.timeout.ms = 10000
+2026-12-01T03:16:49.262900923Z 	ssl.cipher.suites = null
+2026-12-01T03:16:49.262903673Z 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+2026-12-01T03:16:49.262907083Z 	ssl.endpoint.identification.algorithm = https
+2026-12-01T03:16:49.262909394Z 	ssl.engine.factory.class = null
+2026-12-01T03:16:49.262912784Z 	ssl.key.password = null
+2026-12-01T03:16:49.262914644Z 	ssl.keymanager.algorithm = SunX509
+2026-12-01T03:16:49.262916664Z 	ssl.keystore.certificate.chain = null
+2026-12-01T03:16:49.262918484Z 	ssl.keystore.key = null
+2026-12-01T03:16:49.262920504Z 	ssl.keystore.location = null
+2026-12-01T03:16:49.262922345Z 	ssl.keystore.password = null
+2026-12-01T03:16:49.262923995Z 	ssl.keystore.type = JKS
+2026-12-01T03:16:49.262925775Z 	ssl.protocol = TLSv1.3
+2026-12-01T03:16:49.262927365Z 	ssl.provider = null
+2026-12-01T03:16:49.262929065Z 	ssl.secure.random.implementation = null
+2026-12-01T03:16:49.262930835Z 	ssl.trustmanager.algorithm = PKIX
+2026-12-01T03:16:49.262932535Z 	ssl.truststore.certificates = null
+2026-12-01T03:16:49.262934176Z 	ssl.truststore.location = null
+2026-12-01T03:16:49.262936206Z 	ssl.truststore.password = null
+2026-12-01T03:16:49.262939426Z 	ssl.truststore.type = JKS
+2026-12-01T03:16:49.262942386Z 
+2026-12-01T03:16:49.444660041Z 2026-12-01T03:16:49.443Z  INFO 1 --- [reservation] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-12-01T03:16:49.444824224Z 2026-12-01T03:16:49.444Z  INFO 1 --- [reservation] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-12-01T03:16:49.444947503Z 2026-12-01T03:16:49.444Z  INFO 1 --- [reservation] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796095009442
+2026-12-01T03:16:49.818493304Z 2026-12-01T03:16:49.817Z  INFO 1 --- [reservation] [rvation-admin-0] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for reservation-admin-0 unregistered
+2026-12-01T03:16:49.824771587Z 2026-12-01T03:16:49.824Z  INFO 1 --- [reservation] [rvation-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-01T03:16:49.824799919Z 2026-12-01T03:16:49.824Z  INFO 1 --- [reservation] [rvation-admin-0] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-01T03:16:49.824823316Z 2026-12-01T03:16:49.824Z  INFO 1 --- [reservation] [rvation-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-01T03:16:49.848702419Z 2026-12-01T03:16:49.848Z  INFO 1 --- [reservation] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
+2026-12-01T03:16:49.876075472Z 2026-12-01T03:16:49.875Z  INFO 1 --- [reservation] [           main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+2026-12-01T03:16:49.876096374Z 	allow.auto.create.topics = true
+2026-12-01T03:16:49.876099104Z 	auto.commit.interval.ms = 5000
+2026-12-01T03:16:49.876101524Z 	auto.include.jmx.reporter = true
+2026-12-01T03:16:49.876104024Z 	auto.offset.reset = earliest
+2026-12-01T03:16:49.876105584Z 	bootstrap.servers = [redpanda:9092]
+2026-12-01T03:16:49.876107074Z 	check.crcs = true
+2026-12-01T03:16:49.876109275Z 	client.dns.lookup = use_all_dns_ips
+2026-12-01T03:16:49.876110755Z 	client.id = consumer-reservation-1
+2026-12-01T03:16:49.876112315Z 	client.rack = 
+2026-12-01T03:16:49.876114405Z 	connections.max.idle.ms = 540000
+2026-12-01T03:16:49.876115905Z 	default.api.timeout.ms = 60000
+2026-12-01T03:16:49.876117435Z 	enable.auto.commit = false
+2026-12-01T03:16:49.876118965Z 	enable.metrics.push = true
+2026-12-01T03:16:49.876120566Z 	exclude.internal.topics = true
+2026-12-01T03:16:49.876122226Z 	fetch.max.bytes = 52428800
+2026-12-01T03:16:49.876123776Z 	fetch.max.wait.ms = 500
+2026-12-01T03:16:49.876125336Z 	fetch.min.bytes = 1
+2026-12-01T03:16:49.876127006Z 	group.id = reservation
+2026-12-01T03:16:49.876128576Z 	group.instance.id = null
+2026-12-01T03:16:49.876130096Z 	group.protocol = classic
+2026-12-01T03:16:49.876131556Z 	group.remote.assignor = null
+2026-12-01T03:16:49.876133147Z 	heartbeat.interval.ms = 3000
+2026-12-01T03:16:49.876134617Z 	interceptor.classes = []
+2026-12-01T03:16:49.876136327Z 	internal.leave.group.on.close = true
+2026-12-01T03:16:49.876137947Z 	internal.throw.on.fetch.stable.offset.unsupported = false
+2026-12-01T03:16:49.876140277Z 	isolation.level = read_uncommitted
+2026-12-01T03:16:49.876141757Z 	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+2026-12-01T03:16:49.876143967Z 	max.partition.fetch.bytes = 1048576
+2026-12-01T03:16:49.876145648Z 	max.poll.interval.ms = 300000
+2026-12-01T03:16:49.876147278Z 	max.poll.records = 500
+2026-12-01T03:16:49.876149018Z 	metadata.max.age.ms = 300000
+2026-12-01T03:16:49.876150578Z 	metadata.recovery.strategy = none
+2026-12-01T03:16:49.876152118Z 	metric.reporters = []
+2026-12-01T03:16:49.876153738Z 	metrics.num.samples = 2
+2026-12-01T03:16:49.876155338Z 	metrics.recording.level = INFO
+2026-12-01T03:16:49.876156918Z 	metrics.sample.window.ms = 30000
+2026-12-01T03:16:49.876158689Z 	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+2026-12-01T03:16:49.876163409Z 	receive.buffer.bytes = 65536
+2026-12-01T03:16:49.876165029Z 	reconnect.backoff.max.ms = 1000
+2026-12-01T03:16:49.876166639Z 	reconnect.backoff.ms = 50
+2026-12-01T03:16:49.876168229Z 	request.timeout.ms = 30000
+2026-12-01T03:16:49.876169799Z 	retry.backoff.max.ms = 1000
+2026-12-01T03:16:49.876171510Z 	retry.backoff.ms = 100
+2026-12-01T03:16:49.876173130Z 	sasl.client.callback.handler.class = null
+2026-12-01T03:16:49.876174840Z 	sasl.jaas.config = null
+2026-12-01T03:16:49.876176460Z 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+2026-12-01T03:16:49.876177970Z 	sasl.kerberos.min.time.before.relogin = 60000
+2026-12-01T03:16:49.876179650Z 	sasl.kerberos.service.name = null
+2026-12-01T03:16:49.876181310Z 	sasl.kerberos.ticket.renew.jitter = 0.05
+2026-12-01T03:16:49.876183031Z 	sasl.kerberos.ticket.renew.window.factor = 0.8
+2026-12-01T03:16:49.876184631Z 	sasl.login.callback.handler.class = null
+2026-12-01T03:16:49.876186271Z 	sasl.login.class = null
+2026-12-01T03:16:49.876187981Z 	sasl.login.connect.timeout.ms = null
+2026-12-01T03:16:49.876189571Z 	sasl.login.read.timeout.ms = null
+2026-12-01T03:16:49.876192731Z 	sasl.login.refresh.buffer.seconds = 300
+2026-12-01T03:16:49.876194621Z 	sasl.login.refresh.min.period.seconds = 60
+2026-12-01T03:16:49.876196292Z 	sasl.login.refresh.window.factor = 0.8
+2026-12-01T03:16:49.876197922Z 	sasl.login.refresh.window.jitter = 0.05
+2026-12-01T03:16:49.876199502Z 	sasl.login.retry.backoff.max.ms = 10000
+2026-12-01T03:16:49.876201242Z 	sasl.login.retry.backoff.ms = 100
+2026-12-01T03:16:49.876202822Z 	sasl.mechanism = GSSAPI
+2026-12-01T03:16:49.876204642Z 	sasl.oauthbearer.clock.skew.seconds = 30
+2026-12-01T03:16:49.876206212Z 	sasl.oauthbearer.expected.audience = null
+2026-12-01T03:16:49.876219633Z 	sasl.oauthbearer.expected.issuer = null
+2026-12-01T03:16:49.876221334Z 	sasl.oauthbearer.header.urlencode = false
+2026-12-01T03:16:49.876222944Z 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+2026-12-01T03:16:49.876224494Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+2026-12-01T03:16:49.876226334Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+2026-12-01T03:16:49.876227914Z 	sasl.oauthbearer.jwks.endpoint.url = null
+2026-12-01T03:16:49.876229454Z 	sasl.oauthbearer.scope.claim.name = scope
+2026-12-01T03:16:49.876230984Z 	sasl.oauthbearer.sub.claim.name = sub
+2026-12-01T03:16:49.876232484Z 	sasl.oauthbearer.token.endpoint.url = null
+2026-12-01T03:16:49.876234075Z 	security.protocol = PLAINTEXT
+2026-12-01T03:16:49.876235695Z 	security.providers = null
+2026-12-01T03:16:49.876237615Z 	send.buffer.bytes = 131072
+2026-12-01T03:16:49.876239445Z 	session.timeout.ms = 45000
+2026-12-01T03:16:49.876241065Z 	socket.connection.setup.timeout.max.ms = 30000
+2026-12-01T03:16:49.876242665Z 	socket.connection.setup.timeout.ms = 10000
+2026-12-01T03:16:49.876244195Z 	ssl.cipher.suites = null
+2026-12-01T03:16:49.876245656Z 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+2026-12-01T03:16:49.876247136Z 	ssl.endpoint.identification.algorithm = https
+2026-12-01T03:16:49.876248646Z 	ssl.engine.factory.class = null
+2026-12-01T03:16:49.876250136Z 	ssl.key.password = null
+2026-12-01T03:16:49.876251646Z 	ssl.keymanager.algorithm = SunX509
+2026-12-01T03:16:49.876253156Z 	ssl.keystore.certificate.chain = null
+2026-12-01T03:16:49.876254786Z 	ssl.keystore.key = null
+2026-12-01T03:16:49.876256386Z 	ssl.keystore.location = null
+2026-12-01T03:16:49.876258167Z 	ssl.keystore.password = null
+2026-12-01T03:16:49.876259827Z 	ssl.keystore.type = JKS
+2026-12-01T03:16:49.876261467Z 	ssl.protocol = TLSv1.3
+2026-12-01T03:16:49.876262957Z 	ssl.provider = null
+2026-12-01T03:16:49.876264617Z 	ssl.secure.random.implementation = null
+2026-12-01T03:16:49.876266227Z 	ssl.trustmanager.algorithm = PKIX
+2026-12-01T03:16:49.876267847Z 	ssl.truststore.certificates = null
+2026-12-01T03:16:49.876269467Z 	ssl.truststore.location = null
+2026-12-01T03:16:49.876271068Z 	ssl.truststore.password = null
+2026-12-01T03:16:49.876272778Z 	ssl.truststore.type = JKS
+2026-12-01T03:16:49.876274378Z 	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+2026-12-01T03:16:49.876276188Z 
+2026-12-01T03:16:49.901836380Z 2026-12-01T03:16:49.901Z  INFO 1 --- [reservation] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-01T03:16:49.940484280Z 2026-12-01T03:16:49.939Z  INFO 1 --- [reservation] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-12-01T03:16:49.940506841Z 2026-12-01T03:16:49.940Z  INFO 1 --- [reservation] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-12-01T03:16:49.940508802Z 2026-12-01T03:16:49.940Z  INFO 1 --- [reservation] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796095009939
+2026-12-01T03:16:49.947645272Z 2026-12-01T03:16:49.947Z  INFO 1 --- [reservation] [           main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-reservation-1, groupId=reservation] Subscribed to topic(s): reservation.wallet
+2026-12-01T03:16:49.961683794Z 2026-12-01T03:16:49.961Z  INFO 1 --- [reservation] [ilability-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-reservation-1, groupId=reservation] Cluster ID: redpanda.e3cd5b04-5647-4511-ab84-57df3a72fcec
+2026-12-01T03:16:49.962163313Z 2026-12-01T03:16:49.961Z  INFO 1 --- [reservation] [           main] c.g.e.r.ReservationApplication           : Started ReservationApplication in 7.147 seconds (process running for 8.038)
+2026-12-01T03:16:49.963541643Z 2026-12-01T03:16:49.963Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] Discovered group coordinator redpanda:9092 (id: 2147483647 rack: null)
+2026-12-01T03:16:49.966020571Z 2026-12-01T03:16:49.965Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] (Re-)joining group
+2026-12-01T03:16:49.978400830Z 2026-12-01T03:16:49.977Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] Request joining group due to: need to re-join with the given member-id: consumer-reservation-1-d02436d1-cc7d-49d2-baf0-89008ecc5808
+2026-12-01T03:16:49.979213783Z 2026-12-01T03:16:49.978Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] (Re-)joining group
+2026-12-01T03:16:49.980048582Z 2026-12-01T03:16:49.979Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] Successfully joined group with generation Generation{generationId=1, memberId='consumer-reservation-1-d02436d1-cc7d-49d2-baf0-89008ecc5808', protocol='range'}
+2026-12-01T03:16:49.987319083Z 2026-12-01T03:16:49.986Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] Finished assignment for group at generation 1: {consumer-reservation-1-d02436d1-cc7d-49d2-baf0-89008ecc5808=Assignment(partitions=[reservation.wallet-0])}
+2026-12-01T03:16:49.990413240Z 2026-12-01T03:16:49.990Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] Successfully synced group in generation Generation{generationId=1, memberId='consumer-reservation-1-d02436d1-cc7d-49d2-baf0-89008ecc5808', protocol='range'}
+2026-12-01T03:16:49.991082178Z 2026-12-01T03:16:49.990Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] Notifying assignor about the new Assignment(partitions=[reservation.wallet-0])
+2026-12-01T03:16:49.993243186Z 2026-12-01T03:16:49.992Z  INFO 1 --- [reservation] [ilability-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-reservation-1, groupId=reservation] Adding newly assigned partitions: reservation.wallet-0
+2026-12-01T03:16:49.998285170Z 2026-12-01T03:16:49.997Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] Found no committed offset for partition reservation.wallet-0
+2026-12-01T03:16:50.004326232Z 2026-12-01T03:16:50.003Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-reservation-1, groupId=reservation] Resetting offset for partition reservation.wallet-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[redpanda:9092 (id: 0 rack: null)], epoch=1}}.
+2026-12-01T03:16:50.005286644Z 2026-12-01T03:16:50.004Z  INFO 1 --- [reservation] [ilability-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : reservation: partitions assigned: [reservation.wallet-0]
+2026-12-01T03:16:50.019238655Z 2026-12-01T03:16:50.018Z  INFO 1 --- [reservation] [   scheduling-3] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-01T03:16:50.199662994Z 2026-12-01T03:16:50.199Z  INFO 1 --- [reservation] [   scheduling-3] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@71a8c286
+2026-12-01T03:16:50.203280144Z 2026-12-01T03:16:50.202Z  INFO 1 --- [reservation] [   scheduling-3] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-01T03:19:07.999107101Z 2026-12-01T03:19:07.998Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] Request joining group due to: group is already rebalancing
+2026-12-01T03:19:07.999741377Z 2026-12-01T03:19:07.999Z  INFO 1 --- [reservation] [ilability-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-reservation-1, groupId=reservation] Revoke previously assigned partitions reservation.wallet-0
+2026-12-01T03:19:08.000099052Z 2026-12-01T03:19:07.999Z  INFO 1 --- [reservation] [ilability-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : reservation: partitions revoked: [reservation.wallet-0]
+2026-12-01T03:19:08.000565145Z 2026-12-01T03:19:08.000Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] (Re-)joining group
+2026-12-01T03:19:08.002102884Z 2026-12-01T03:19:08.001Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] Successfully joined group with generation Generation{generationId=2, memberId='consumer-reservation-1-d02436d1-cc7d-49d2-baf0-89008ecc5808', protocol='range'}
+2026-12-01T03:19:08.002446109Z 2026-12-01T03:19:08.002Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] Finished assignment for group at generation 2: {consumer-reservation-1-fe4a286c-9448-464d-9257-0df79d3c5dd3=Assignment(partitions=[]), consumer-reservation-1-d02436d1-cc7d-49d2-baf0-89008ecc5808=Assignment(partitions=[reservation.wallet-0])}
+2026-12-01T03:19:08.003154667Z 2026-12-01T03:19:08.003Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] Successfully synced group in generation Generation{generationId=2, memberId='consumer-reservation-1-d02436d1-cc7d-49d2-baf0-89008ecc5808', protocol='range'}
+2026-12-01T03:19:08.003305235Z 2026-12-01T03:19:08.003Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] Notifying assignor about the new Assignment(partitions=[reservation.wallet-0])
+2026-12-01T03:19:08.003314356Z 2026-12-01T03:19:08.003Z  INFO 1 --- [reservation] [ilability-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-reservation-1, groupId=reservation] Adding newly assigned partitions: reservation.wallet-0
+2026-12-01T03:19:08.003788854Z 2026-12-01T03:19:08.003Z  INFO 1 --- [reservation] [ilability-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-reservation-1, groupId=reservation] Found no committed offset for partition reservation.wallet-0
+2026-12-01T03:19:08.321671309Z 2026-12-01T03:19:08.321Z  INFO 1 --- [reservation] [d | reservation] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-reservation-1, groupId=reservation] Resetting offset for partition reservation.wallet-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[redpanda:9092 (id: 0 rack: null)], epoch=1}}.
+2026-12-01T03:19:08.321774937Z 2026-12-01T03:19:08.321Z  INFO 1 --- [reservation] [ilability-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : reservation: partitions assigned: [reservation.wallet-0]

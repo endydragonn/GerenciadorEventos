@@ -1,0 +1,65 @@
+1796092885770665509,gerenciador-consumo-mono-redpanda-1,start
+1796092885919662977,gerenciador-consumo-mono-db-1,start
+1796092886821380771,gerenciador-consumo-mono-redpanda-1,health_status: healthy
+1796092887977903450,gerenciador-consumo-mono-db-1,health_status: healthy
+1796092888524653313,gerenciador-consumo-mono-supabase-pooler-1,start
+1796092891622358459,gerenciador-consumo-mono-supabase-pooler-1,health_status: healthy
+1796092892122649457,gerenciador-consumo-mono-backend-1,start
+1796093009570081446,gerenciador-consumo-mono-backend-2,start
+1796093126711627975,gerenciador-consumo-mono-db-1,die
+1796093126805532261,gerenciador-consumo-mono-supabase-pooler-1,die
+1796093126853370774,gerenciador-consumo-mono-backend-1,die
+1796093126915231503,gerenciador-consumo-mono-backend-2,die
+1796093126987310725,gerenciador-consumo-mono-redpanda-1,die
+1796093495871871686,gerenciador-consumo-mono-redpanda-1,start
+1796093496032014667,gerenciador-consumo-mono-db-1,start
+1796093496923335981,gerenciador-consumo-mono-redpanda-1,health_status: healthy
+1796093498095649284,gerenciador-consumo-mono-db-1,health_status: healthy
+1796093498644738541,gerenciador-consumo-mono-supabase-pooler-1,start
+1796093501740148535,gerenciador-consumo-mono-supabase-pooler-1,health_status: healthy
+1796093502268696430,gerenciador-consumo-mono-backend-1,start
+1796093619634789109,gerenciador-consumo-mono-backend-2,start
+1796093736537852737,gerenciador-consumo-mono-supabase-pooler-1,die
+1796093736641886896,gerenciador-consumo-mono-backend-1,die
+1796093736714995519,gerenciador-consumo-mono-backend-2,die
+1796093736773900776,gerenciador-consumo-mono-db-1,die
+1796093736837972027,gerenciador-consumo-mono-redpanda-1,die
+1796094105687677622,gerenciador-consumo-mono-db-1,start
+1796094105823734695,gerenciador-consumo-mono-redpanda-1,start
+1796094106874769541,gerenciador-consumo-mono-redpanda-1,health_status: healthy
+1796094107745424682,gerenciador-consumo-mono-db-1,health_status: healthy
+1796094108294005070,gerenciador-consumo-mono-supabase-pooler-1,start
+1796094111390162166,gerenciador-consumo-mono-supabase-pooler-1,health_status: healthy
+1796094111909793955,gerenciador-consumo-mono-backend-1,start
+1796094229480066082,gerenciador-consumo-mono-backend-2,start
+1796094346475091513,gerenciador-consumo-mono-backend-2,die
+1796094346549734350,gerenciador-consumo-mono-db-1,die
+1796094346631860072,gerenciador-consumo-mono-supabase-pooler-1,die
+1796094346734838624,gerenciador-consumo-mono-backend-1,die
+1796094346806518521,gerenciador-consumo-mono-redpanda-1,die
+1796094715161807387,gerenciador-consumo-mono-redpanda-1,start
+1796094715309514627,gerenciador-consumo-mono-db-1,start
+1796094716212242851,gerenciador-consumo-mono-redpanda-1,health_status: healthy
+1796094717366726067,gerenciador-consumo-mono-db-1,health_status: healthy
+1796094717922574938,gerenciador-consumo-mono-supabase-pooler-1,start
+1796094721016009582,gerenciador-consumo-mono-supabase-pooler-1,health_status: healthy
+1796094721538574533,gerenciador-consumo-mono-backend-1,start
+1796094836410590151,gerenciador-consumo-mono-backend-2,start
+1796094953413209463,gerenciador-consumo-mono-db-1,die
+1796094953494796093,gerenciador-consumo-mono-supabase-pooler-1,die
+1796094953554782228,gerenciador-consumo-mono-backend-2,die
+1796094953602654479,gerenciador-consumo-mono-redpanda-1,die
+1796094953665596005,gerenciador-consumo-mono-backend-1,die
+1796095322696234041,gerenciador-consumo-mono-db-1,start
+1796095322818626705,gerenciador-consumo-mono-redpanda-1,start
+1796095323867606227,gerenciador-consumo-mono-redpanda-1,health_status: healthy
+1796095324753855323,gerenciador-consumo-mono-db-1,health_status: healthy
+1796095325308118787,gerenciador-consumo-mono-supabase-pooler-1,start
+1796095328400368579,gerenciador-consumo-mono-supabase-pooler-1,health_status: healthy
+1796095328931331251,gerenciador-consumo-mono-backend-1,start
+1796095446461473306,gerenciador-consumo-mono-backend-2,start
+1796095563471718834,gerenciador-consumo-mono-db-1,die
+1796095563586577887,gerenciador-consumo-mono-backend-1,die
+1796095563641441638,gerenciador-consumo-mono-redpanda-1,die
+1796095563749599837,gerenciador-consumo-mono-supabase-pooler-1,die
+1796095563824137626,gerenciador-consumo-mono-backend-2,die

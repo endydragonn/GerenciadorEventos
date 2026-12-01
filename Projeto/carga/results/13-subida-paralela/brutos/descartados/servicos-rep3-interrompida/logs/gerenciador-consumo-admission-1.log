@@ -1,0 +1,26 @@
+2026-12-01T02:17:11.751691343Z 
+2026-12-01T02:17:11.751730986Z   .   ____          _            __ _ _
+2026-12-01T02:17:11.751734256Z  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+2026-12-01T02:17:11.751735927Z ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+2026-12-01T02:17:11.751737567Z  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+2026-12-01T02:17:11.751739247Z   '  |____| .__|_| |_|_| |_\__, | / / / /
+2026-12-01T02:17:11.751740907Z  =========|_|==============|___/=/_/_/_/
+2026-12-01T02:17:11.751742587Z 
+2026-12-01T02:17:11.752099447Z  :: Spring Boot ::                (v3.5.7)
+2026-12-01T02:17:11.752105388Z 
+2026-12-01T02:17:11.807501577Z 2026-12-01T02:17:11.805Z  INFO 1 --- [admission] [           main] c.g.e.admission.AdmissionApplication     : Starting AdmissionApplication v0.0.1-SNAPSHOT using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /app)
+2026-12-01T02:17:11.808290289Z 2026-12-01T02:17:11.808Z  INFO 1 --- [admission] [           main] c.g.e.admission.AdmissionApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T02:17:12.665657097Z 2026-12-01T02:17:12.665Z  INFO 1 --- [admission] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01T02:17:12.668031256Z 2026-12-01T02:17:12.667Z  INFO 1 --- [admission] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01T02:17:12.697626477Z 2026-12-01T02:17:12.697Z  INFO 1 --- [admission] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+2026-12-01T02:17:13.104898681Z 2026-12-01T02:17:13.103Z  INFO 1 --- [admission] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8085 (http)
+2026-12-01T02:17:13.116578051Z 2026-12-01T02:17:13.116Z  INFO 1 --- [admission] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T02:17:13.116995686Z 2026-12-01T02:17:13.116Z  INFO 1 --- [admission] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-01T02:17:13.145459933Z 2026-12-01T02:17:13.145Z  INFO 1 --- [admission] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-01T02:17:13.146193985Z 2026-12-01T02:17:13.145Z  INFO 1 --- [admission] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1290 ms
+2026-12-01T02:17:13.377909805Z WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+2026-12-01T02:17:13.377932827Z WARNING: sun.misc.Unsafe::allocateMemory has been called by io.netty.util.internal.PlatformDependent0$2 (jar:nested:/app/app.jar/!BOOT-INF/lib/netty-common-4.1.128.Final.jar!/)
+2026-12-01T02:17:13.377935787Z WARNING: Please consider reporting this to the maintainers of class io.netty.util.internal.PlatformDependent0$2
+2026-12-01T02:17:13.377938387Z WARNING: sun.misc.Unsafe::allocateMemory will be removed in a future release
+2026-12-01T02:17:14.594099998Z 2026-12-01T02:17:14.593Z  INFO 1 --- [admission] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8085 (http) with context path '/'
+2026-12-01T02:17:14.784812198Z 2026-12-01T02:17:14.784Z  INFO 1 --- [admission] [           main] c.g.e.admission.AdmissionApplication     : Started AdmissionApplication in 3.339 seconds (process running for 3.812)
