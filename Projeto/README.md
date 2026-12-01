@@ -53,9 +53,9 @@ Ou de dentro de `Projeto/`: `cd Projeto && docker compose up -d --wait`.
 | `frontend` | `gerenciador-frontend` | 8088 | Flutter Web servido por nginx |
 | `notification-seek`, `stock-seek` | sem nome fixo | - | one-shots do 1º `up`: posicionam os groups `notification` e `stock` no Redpanda (só se o group ainda não existe) e terminam com 0 |
 
-Ordem de dependência (`depends_on` com `service_healthy`): o `frontend` espera o `backend`; o `backend` espera `reservation`,
-`catalog` e `identity`; o `reservation` espera o `stock`, que espera o `stock-seek`; o `admission` espera `redis`, `rabbitmq` e
-`reservation`; o `notification` espera o `notification-seek`. O `backend` **não** depende do `admission` nem do `notification`: com
+Ordem de dependência (`depends_on` com `service_healthy`): o `frontend` espera o `backend`; os serviços Java esperam o `supabase-pooler` e o `redpanda`;
+o `stock` espera o `stock-seek`; o `admission` espera `redis` e `rabbitmq`. Desde a etapa 13 o `backend` não espera `identity`, `catalog` e
+`reservation`, o `reservation` não espera o `stock` e o `admission` não espera o `reservation` (são chamados por requisição; 503 até subirem); o `notification` espera o `notification-seek`. O `backend` **não** depende do `admission` nem do `notification`: com
 eles parados a reserva segue síncrona e o cadastro segue funcionando (o e-mail sai quando o `notification` volta).
 
 - Rede: `gerenciador-net`. Volumes: `supabase-db-data`, `db-config`, `redpanda-data` e `identity-keys`.

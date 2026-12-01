@@ -18,10 +18,10 @@ Para depurar com a imagem completa: `docker compose -f Projeto/docker-compose.ym
   — container `gerenciador-notification`, sem porta. Ver "Serviço notification". O `backend` NÃO depende dele.
 - Serviço `reservation` (issue #33): `docker compose -f Projeto/docker-compose.yml up -d reservation` — container
   `gerenciador-reservation`, API interna na `:8082` **só na rede `gerenciador-net`** (sem porta no host). Ver "Serviço reservation".
-  O `backend` **depende dele** (`depends_on: reservation: service_healthy`): sem ele não há reserva (o resto do monólito sobe).
+  O `backend` não espera por ele no boot (desde a etapa 13; só pooler e Redpanda): sem ele não há reserva (503), o resto do gateway funciona.
 - Serviço `stock` (issue #47): `docker compose -f Projeto/docker-compose.yml up -d stock` — container `gerenciador-stock`, API interna na `:8086` **só na rede**; entrypoint
-  `com.gerenciador.eventos.stock.StockApplication`, `stock/Dockerfile`. Dono do `eventcap` (CAS) e do ledger de holds; o `reservation` **depende dele** (`service_healthy`, que por sua vez espera o
-  one-shot `stock-seek`). Ver "Serviço stock e saga stock + wallet".
+  `com.gerenciador.eventos.stock.StockApplication`, `stock/Dockerfile`. Dono do `eventcap` (CAS) e do ledger de holds; o `stock` espera o
+  one-shot `stock-seek`; o `reservation` o chama por requisição e não espera por ele no boot (desde a etapa 13). Ver "Serviço stock e saga stock + wallet".
 - Serviço `catalog` (issue #35): `docker compose -f Projeto/docker-compose.yml up -d catalog` — container `gerenciador-catalog`,
   API interna na `:8083` **só na rede**; entrypoint `com.gerenciador.eventos.catalog.CatalogApplication`, `catalog/Dockerfile`. O `backend`
   também depende dele (`service_healthy`); com ele parado `/bff/events/**` e a reserva respondem 503 (na reserva, um positivo de `exists`
@@ -33,8 +33,8 @@ Para depurar com a imagem completa: `docker compose -f Projeto/docker-compose.ym
   migração `20261028` pendente (`PublicSchemaGuard`). Ver "Serviço identity".
 - Serviço `admission` (issue #41): `docker compose -f Projeto/docker-compose.yml up -d admission` — container `gerenciador-admission`, API interna
   na `:8085` **só na rede**; entrypoint `com.gerenciador.eventos.admission.AdmissionApplication`, `admission/Dockerfile`. Sobe junto o **Redis**
-  (`gerenciador-redis`) e, desde a #42, o **RabbitMQ** (`gerenciador-rabbitmq`) e o `reservation` (depende dos três, `service_healthy`: o worker pool da fila de
-  admissão chama o reservation). O `backend` **não** depende dele (o gateway faz fail-open): com ele parado a reserva segue
+  (`gerenciador-redis`) e, desde a #42, o **RabbitMQ** (`gerenciador-rabbitmq`) (depende dos dois, `service_healthy`; o `reservation` é chamado pelo worker por mensagem e,
+  desde a etapa 13, não é esperado no boot). O `backend` **não** depende dele (o gateway faz fail-open): com ele parado a reserva segue
   síncrona, só sem a contagem. **`REDIS_PASSWORD`, `RABBITMQ_USER` e `RABBITMQ_PASSWORD` são obrigatórias** no `Projeto/.env` (ver "Serviço admission"). Sem datasource.
 - Local: `cd Projeto/Backend && mvn -pl monolito -am spring-boot:run` (ou `mvn -pl notification -am spring-boot:run`, `mvn -pl identity -am spring-boot:run`,
   `mvn -pl reservation -am spring-boot:run`) — precisa de um Postgres em `localhost:5433` (e, para a reserva, do `reservation` em
@@ -1690,7 +1690,7 @@ O `reservation` mantém nome, container, porta `:8082` e a API `/internal/reserv
   503 (nunca 404). O gateway continua com 2 chamadas; dentro do `reservation` cada uma ganha um salto.
 - **Compose / escala**: `stock` fixo em 1 réplica (fora do scaler e do `haproxy.cfg`; as réplicas do `reservation` o chamam por `http://stock:8086`),
   **Hikari 250 literal** no base e no override (nunca `${SPRING_DATASOURCE_HIKARI_MAXIMUM_POOL_SIZE...}`: o kit de carga exporta essa variável para o
-  `reservation`). Só o `reservation` depende do `stock` (`service_healthy`, que espera o `stock-seek`); o `catalog` não (a criação de evento segue com o `stock`
+  `reservation`). Ninguém espera o `stock` no boot desde a etapa 13 (ele espera o `stock-seek`; o `reservation` o chama por requisição); o `catalog` não (a criação de evento segue com o `stock`
   fora e o `eventcap` vem pela reconciliação). Cliente `reservation → stock`: pool 400 (≥ Tomcat 300), conectar 2 s, pool 5 s, resposta 10 s, evict 20 s, sem retry
   (`STOCK_CLIENT_*`). **Conta do Supavisor (≤ 1500):** base 1000 (reservation) + 250 (stock) + 10 (backend) + 3 (notification) + 100 (catalog) + 100 (identity) =
   **1463**; override de autoescala 3×300 + 3×10 + 3×3 + 3×50 + 3×50 + 250 = **1489** (folga de 11; pré-condição da R5: Hikari de identity/catalog da R4 ≤ 51 por

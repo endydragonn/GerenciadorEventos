@@ -50,6 +50,9 @@ services:
       timeout: 5s
       retries: 5
       start_period: 60s
+      # start_interval (todos os healthchecks): durante o start_period o Docker checa a cada start_interval (default 5 s); com 1 s cada
+      # degrau da subida fica pronto quando o serviço fica, não no próximo múltiplo de 5 s (etapa 13). Depois do start_period vale o interval.
+      start_interval: 1s
     restart: unless-stopped
 
   # Backbone Kafka-compatível (issue #27, ADR "Event-Backbone-Event-Store"). Um nó, modo dev, memória
@@ -76,6 +79,7 @@ services:
       timeout: 5s
       retries: 6
       start_period: 20s
+      start_interval: 1s
     restart: unless-stopped
 
   # Redis (issue #41): o contador de RPM por evento do serviço admission (chaves adm:cnt:<evento>:<bucket>, todas com TTL) e, desde a #42, o
@@ -102,6 +106,7 @@ services:
       timeout: 3s
       retries: 10
       start_period: 5s
+      start_interval: 1s
     restart: unless-stopped
 
   # RabbitMQ (issue #42): a fila de admissão do serviço admission (exchange `admission`, fila `admission.requests` com TTL e dead-letter,
@@ -125,6 +130,7 @@ services:
       timeout: 10s
       retries: 20
       start_period: 20s
+      start_interval: 2s
     restart: unless-stopped
 
   backend:
@@ -199,16 +205,13 @@ services:
       timeout: 3s
       retries: 20
       start_period: 30s
+      start_interval: 1s
+    # Só o que o boot exige (etapa 13): banco (Hikari) e broker. identity, catalog e reservation são chamados por requisição, não no boot;
+    # sem eles o gateway responde 503 até subirem (o `up --wait`, os testes e a carga esperam todos ficarem healthy).
     depends_on:
       supabase-pooler:
         condition: service_healthy
       redpanda:
-        condition: service_healthy
-      reservation:
-        condition: service_healthy
-      catalog:
-        condition: service_healthy
-      identity:
         condition: service_healthy
     restart: unless-stopped
 
@@ -260,12 +263,12 @@ services:
       timeout: 3s
       retries: 20
       start_period: 20s
+      start_interval: 1s
+    # O reservation é chamado pelo worker por mensagem, não no boot: sem depends_on nele (etapa 13). O RabbitMQ fica: a topologia é declarada no boot.
     depends_on:
       redis:
         condition: service_healthy
       rabbitmq:
-        condition: service_healthy
-      reservation:
         condition: service_healthy
     restart: unless-stopped
 
@@ -307,6 +310,7 @@ services:
       timeout: 3s
       retries: 20
       start_period: 20s
+      start_interval: 1s
     depends_on:
       supabase-pooler:
         condition: service_healthy
@@ -346,6 +350,7 @@ services:
       timeout: 3s
       retries: 20
       start_period: 20s
+      start_interval: 1s
     depends_on:
       supabase-pooler:
         condition: service_healthy
@@ -391,12 +396,12 @@ services:
       timeout: 3s
       retries: 20
       start_period: 20s
+      start_interval: 1s
+    # O stock é chamado por requisição (holds), não no boot: sem depends_on nele (etapa 13).
     depends_on:
       supabase-pooler:
         condition: service_healthy
       redpanda:
-        condition: service_healthy
-      stock:
         condition: service_healthy
     restart: unless-stopped
 
@@ -431,6 +436,7 @@ services:
       timeout: 3s
       retries: 20
       start_period: 20s
+      start_interval: 1s
     depends_on:
       supabase-pooler:
         condition: service_healthy
@@ -492,6 +498,7 @@ services:
       timeout: 3s
       retries: 20
       start_period: 20s
+      start_interval: 1s
     depends_on:
       supabase-pooler:
         condition: service_healthy
@@ -540,6 +547,7 @@ services:
       timeout: 3s
       retries: 10
       start_period: 5s
+      start_interval: 1s
     depends_on:
       backend:
         condition: service_healthy
