@@ -1,0 +1,18 @@
+# Override da subida em paralelo (carga/consumo/medir-subida-paralela.sh, fase `servicos`), aplicado DEPOIS do
+# docker-compose.consumo.yml. Única mudança: o `notification-seek` cria o tópico antes do seek, como o `stock-seek` já faz.
+# Numa stack nova o tópico identity.notification ainda não existe (quem o cria é o identity, que sobe depois do seek) e o
+# `rpk group seek` falha com UNKNOWN_TOPIC_OR_PARTITION (conferido em 2026-11-30, apesar do --allow-new-topics); a etapa 12
+# contornava isso criando o tópico pelo script antes dos one-shots. One-shot, fora dos totais.
+services:
+  notification-seek:
+    command:
+      - |
+        set -eo pipefail
+        export RPK_BROKERS=redpanda:9092
+        rpk topic create identity.notification -p 1 -r 1 >/dev/null 2>&1 || true
+        grupos="$$(rpk group list)"
+        if awk 'NR > 1 && $$2 == "notification" {achou=1} END {exit !achou}' <<<"$$grupos"; then
+          echo "group notification já existe: offsets mantidos"
+        else
+          rpk group seek notification --to end --topics identity.notification --allow-new-topics
+        fi
